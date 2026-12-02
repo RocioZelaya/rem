@@ -1,0 +1,112 @@
+/* Textos de rem en castellano rioplatense: namespace 'plants' (los nombres de plantas y los textos por planta del catálogo no se traducen) */
+const plants = {
+  /** Estaciones (las claves son las de la base: verano, otono…) */
+  season: {
+    verano: 'verano',
+    otono: 'otoño',
+    invierno: 'invierno',
+    primavera: 'primavera',
+  },
+  /** "hoy", "mañana", "en 3 días", "hace 2 días" */
+  when: {
+    today: 'hoy',
+    tomorrow: 'mañana',
+    inDays: 'en {days} días',
+    yesterday: 'ayer',
+    daysAgo: 'hace {days} días',
+  },
+  summary: {
+    dueToday: '{count} para regar hoy',
+    next: 'próximo riego {when}',
+  },
+  /** Qué ventana le conviene */
+  window: {
+    north: 'norte',
+    south: 'sur',
+    sunny: 'ventana al {side} u oeste, con sol directo',
+    shady: 'ventana al {shady} o alejada del vidrio si es al {sunny}',
+    east: 'ventana al este: sol suave de mañana',
+  },
+  /** Orientación de la ventana (PLA-06) */
+  facing: { N: 'norte', NE: 'noreste', E: 'este', SE: 'sureste', S: 'sur', SW: 'suroeste', W: 'oeste', NW: 'noroeste' },
+  facingFit: {
+    lacksLight: 'le falta luz: probá una ventana al {sunny}',
+    tooSunny: 'mucho sol directo: alejala del vidrio o probá una ventana al {shady}',
+  },
+  cats: {
+    badgeSafe: '🐱 apta gatos',
+    badgeToxic: '⚠ tóxica gatos',
+    safe: 'apta para gatos',
+    toxic: 'tóxica para gatos',
+  },
+  /** "Gatos: ASPCA…" (antes salía de plants.seed.json › source) */
+  catalogSource: 'Gatos: ASPCA Toxic and Non-Toxic Plants. Luz y riego: guías generales de cuidado.',
+  watered: '{name} regada',
+  deleted: '{name} borrada',
+  sheet: {
+    facing: 'su ventana da al {dir}',
+    facingUnknown: '¿hacia dónde da su ventana? cargalo en editar y ajusto el riego',
+    facingSooner: 'su ventana da al {dir}, con más sol: la adelanté un día',
+    facingLater: 'su ventana da al {dir}, con menos sol: la atrasé un día',
+    outdoor: ' · afuera',
+    indoor: ' · adentro',
+    water: 'riego',
+    lastWatered: 'regada {when}',
+    neverWatered: 'todavía no la regaste en rem',
+    /** " · cada 7 días en primavera" */
+    every: ' · cada {every} días en {season}',
+    dueToday: 'toca regarla hoy',
+    nextWater: 'próximo riego {when} ({date})',
+    nextWaterDate: "EEE d 'de' MMM",
+    rained: 'llovió el {date}: lo conté como riego',
+    rainedDate: "d 'de' MMM",
+    hot: 'vienen días de calor: la adelanté un día',
+    wateredToday: 'regué hoy',
+    before: 'antes: {dates}',
+    historyDate: 'd MMM',
+    cats: 'gatos',
+    light: 'luz',
+    yourArea: 'tu zona',
+    daylight: '{city}: hoy hay {hours} h de luz. Le conviene {tip}',
+    sunMax: ' (hasta {hours} h de sol directo)',
+    useLocation: 'usar mi ubicación ›',
+    noLocation: 'Sin ubicación',
+    noPermission: 'No diste permiso: sigo usando Buenos Aires.',
+    locationOff: 'Activá la ubicación del teléfono y probá de nuevo.',
+  },
+  form: {
+    facing: '¿hacia dónde da su ventana?',
+    facingOutdoor: '¿hacia dónde da el lugar?',
+    facingNone: 'no sé',
+    facingHint: 'Con más sol se seca antes: ajusto el riego y te digo si le conviene.',
+    editTitle: 'editar planta',
+    newTitle: 'nueva planta',
+    which: '¿qué planta es?',
+    whichPlaceholder: 'potus, monstera, lavanda…',
+    notFound: 'No la tengo en la lista: cargala a mano abajo.',
+    pickOther: 'elegir otra',
+    name: 'nombre o apodo',
+    namePlaceholder: 'la del living',
+    everyDays: 'cada cuántos días la regás',
+    outdoor: 'está afuera (balcón, patio)',
+    outdoorA11y: 'Está afuera',
+    countFromToday: 'Cuento desde hoy; cuando la riegues tocá «regué».',
+    /** nombre si no le puso ninguno */
+    defaultName: 'planta',
+    saved: 'planta guardada',
+  },
+  section: {
+    title: 'plantas',
+    titleA11y: 'plantas, {summary}',
+    dueA11y: '{name}, toca regarla',
+    nextA11y: '{name}, riego {when}',
+    wateredA11y: 'Regué {name}',
+    watered: 'regué',
+    empty: 'Buscá la tuya: te digo si es apta para gatos, cuánta luz quiere y cuándo regarla.',
+    dueToday: 'para regar hoy',
+    upcoming: 'próximas',
+    add: 'agregar planta',
+  },
+};
+
+export default plants;

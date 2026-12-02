@@ -1,0 +1,10 @@
+[
+  { "key": "mercadopago", "label": "Mercado Pago", "pkg": "com.mercadopago.wallet", "ios": ["mercadopago", "mpago"] },
+  { "key": "brubank", "label": "Brubank", "pkg": "com.brubank", "ios": ["brubank"] },
+  { "key": "bbva", "label": "BBVA", "pkg": "com.bbva.nxt_argentina", "ios": ["bbvaar", "bbvanet"] },
+  { "key": "uala", "label": "Ualá", "pkg": "ar.com.bancar.uala", "ios": ["uala"] },
+  { "key": "naranjax", "label": "Naranja X", "pkg": "com.tarjetanaranja.ncuenta", "ios": ["naranjax"] },
+  { "key": "galicia", "label": "Galicia", "pkg": "com.mosync.app_Banco_Galicia", "ios": ["galicia", "bancogalicia"] },
+  { "key": "santander", "label": "Santander", "pkg": "ar.com.santander.rio.mbanking", "ios": ["santanderar", "santanderrio"] },
+  { "key": "otro", "label": "otro", "pkg": null, "ios": [] }
+]

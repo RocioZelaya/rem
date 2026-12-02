@@ -1,0 +1,4132 @@
+{
+  "version": 2,
+  "source": "Gatos: ASPCA Toxic and Non-Toxic Plants. Luz y riego: guías generales de cuidado.",
+  "plants": [
+    {
+      "id": "potus",
+      "name": "potus",
+      "aka": [
+        "pothos",
+        "photos"
+      ],
+      "scientific": "Epipremnum aureum",
+      "cats": "toxic",
+      "catsNote": "irrita boca y estómago (oxalatos de calcio)",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 6,
+        "otono": 9,
+        "invierno": 14,
+        "primavera": 7
+      },
+      "outdoor": false
+    },
+    {
+      "id": "monstera",
+      "name": "monstera",
+      "aka": [
+        "costilla de adán",
+        "costilla de adan"
+      ],
+      "scientific": "Monstera deliciosa",
+      "cats": "toxic",
+      "catsNote": "irrita boca y estómago (oxalatos de calcio)",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 2
+      },
+      "water": {
+        "verano": 7,
+        "otono": 10,
+        "invierno": 14,
+        "primavera": 8
+      },
+      "outdoor": false
+    },
+    {
+      "id": "monstera-adansonii",
+      "name": "monstera adansonii",
+      "aka": [
+        "monkey mask",
+        "monstera ventana"
+      ],
+      "scientific": "Monstera adansonii",
+      "cats": "toxic",
+      "catsNote": "irrita boca y estómago (oxalatos de calcio)",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 5,
+        "otono": 8,
+        "invierno": 12,
+        "primavera": 6
+      },
+      "outdoor": false
+    },
+    {
+      "id": "filodendro",
+      "name": "filodendro",
+      "aka": [
+        "philodendron",
+        "filodendro corazón"
+      ],
+      "scientific": "Philodendron hederaceum",
+      "cats": "toxic",
+      "catsNote": "irrita boca y estómago (oxalatos de calcio)",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 6,
+        "otono": 9,
+        "invierno": 14,
+        "primavera": 7
+      },
+      "outdoor": false
+    },
+    {
+      "id": "guembe",
+      "name": "güembé",
+      "aka": [
+        "guembe",
+        "philodendron selloum",
+        "filodendro selloum"
+      ],
+      "scientific": "Thaumatophyllum bipinnatifidum",
+      "cats": "toxic",
+      "catsNote": "irrita boca y estómago (oxalatos de calcio)",
+      "light": {
+        "verano": "media sombra; sol solo temprano a la mañana",
+        "otono": "sol suave de mañana, sombra a la tarde",
+        "invierno": "luz clara, resguardada de heladas y viento",
+        "primavera": "media sombra luminosa; evitá el sol de la tarde"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 3
+      },
+      "water": {
+        "verano": 5,
+        "otono": 8,
+        "invierno": 14,
+        "primavera": 6
+      },
+      "outdoor": true
+    },
+    {
+      "id": "singonio",
+      "name": "singonio",
+      "aka": [
+        "syngonium",
+        "singonium"
+      ],
+      "scientific": "Syngonium podophyllum",
+      "cats": "toxic",
+      "catsNote": "irrita boca y estómago (oxalatos de calcio)",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 5,
+        "otono": 8,
+        "invierno": 12,
+        "primavera": 6
+      },
+      "outdoor": false
+    },
+    {
+      "id": "espatifilo",
+      "name": "espatifilo",
+      "aka": [
+        "cala de interior",
+        "lirio de la paz",
+        "spathiphyllum"
+      ],
+      "scientific": "Spathiphyllum wallisii",
+      "cats": "toxic",
+      "catsNote": "oxalatos: irrita la boca (no es un lirio verdadero)",
+      "light": {
+        "verano": "luz filtrada o media sombra; nunca sol directo",
+        "otono": "luz indirecta media, lejos de estufas",
+        "invierno": "cerca de la ventana pero sin sol directo",
+        "primavera": "luz filtrada y ambiente húmedo, sin sol directo"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 0
+      },
+      "water": {
+        "verano": 4,
+        "otono": 7,
+        "invierno": 10,
+        "primavera": 5
+      },
+      "outdoor": false
+    },
+    {
+      "id": "anturio",
+      "name": "anturio",
+      "aka": [
+        "anthurium"
+      ],
+      "scientific": "Anthurium andraeanum",
+      "cats": "toxic",
+      "catsNote": "irrita boca y estómago (oxalatos de calcio)",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 5,
+        "otono": 8,
+        "invierno": 12,
+        "primavera": 6
+      },
+      "outdoor": false
+    },
+    {
+      "id": "aglaonema",
+      "name": "aglaonema",
+      "aka": [
+        "aglonema"
+      ],
+      "scientific": "Aglaonema commutatum",
+      "cats": "toxic",
+      "catsNote": "irrita boca y estómago (oxalatos de calcio)",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 7,
+        "otono": 10,
+        "invierno": 14,
+        "primavera": 8
+      },
+      "outdoor": false
+    },
+    {
+      "id": "dieffenbachia",
+      "name": "dieffenbachia",
+      "aka": [
+        "difenbaquia"
+      ],
+      "scientific": "Dieffenbachia seguine",
+      "cats": "toxic",
+      "catsNote": "oxalatos: irrita e hincha boca y lengua",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 6,
+        "otono": 9,
+        "invierno": 14,
+        "primavera": 7
+      },
+      "outdoor": false
+    },
+    {
+      "id": "caladio",
+      "name": "caladio",
+      "aka": [
+        "caladium"
+      ],
+      "scientific": "Caladium bicolor",
+      "cats": "toxic",
+      "catsNote": "irrita boca y estómago (oxalatos de calcio)",
+      "light": {
+        "verano": "luz filtrada o media sombra; nunca sol directo",
+        "otono": "luz indirecta media, lejos de estufas",
+        "invierno": "cerca de la ventana pero sin sol directo",
+        "primavera": "luz filtrada y ambiente húmedo, sin sol directo"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 0
+      },
+      "water": {
+        "verano": 4,
+        "otono": 7,
+        "invierno": 21,
+        "primavera": 6
+      },
+      "outdoor": false
+    },
+    {
+      "id": "alocasia",
+      "name": "alocasia",
+      "aka": [
+        "oreja de elefante",
+        "alocasia polly"
+      ],
+      "scientific": "Alocasia × amazonica",
+      "cats": "toxic",
+      "catsNote": "irrita boca y estómago (oxalatos de calcio)",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 5,
+        "otono": 8,
+        "invierno": 12,
+        "primavera": 6
+      },
+      "outdoor": false
+    },
+    {
+      "id": "zamioculca",
+      "name": "zamioculca",
+      "aka": [
+        "zz",
+        "planta zz",
+        "zamioculcas"
+      ],
+      "scientific": "Zamioculcas zamiifolia",
+      "cats": "toxic",
+      "catsNote": "oxalatos de calcio (documentada, no figura en ASPCA)",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 12,
+        "otono": 18,
+        "invierno": 25,
+        "primavera": 14
+      },
+      "outdoor": false
+    },
+    {
+      "id": "sansevieria",
+      "name": "sansevieria",
+      "aka": [
+        "lengua de suegra",
+        "espada de san jorge",
+        "sanseviera"
+      ],
+      "scientific": "Dracaena trifasciata",
+      "cats": "toxic",
+      "catsNote": "saponinas: vómitos y diarrea",
+      "light": {
+        "verano": "mucha luz; sol directo solo de mañana",
+        "otono": "muy luminoso; algo de sol directo le viene bien",
+        "invierno": "toda la luz posible, pegada a la ventana",
+        "primavera": "mucha luz; sol de mañana, evitá el de la tarde"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 3
+      },
+      "water": {
+        "verano": 14,
+        "otono": 20,
+        "invierno": 30,
+        "primavera": 16
+      },
+      "outdoor": false
+    },
+    {
+      "id": "ficus-lyrata",
+      "name": "ficus lyrata",
+      "aka": [
+        "ficus pandurata",
+        "higuera hoja de violín"
+      ],
+      "scientific": "Ficus lyrata",
+      "cats": "toxic",
+      "catsNote": "savia irritante: boca, estómago y piel",
+      "light": {
+        "verano": "mucha luz; sol directo solo de mañana",
+        "otono": "muy luminoso; algo de sol directo le viene bien",
+        "invierno": "toda la luz posible, pegada a la ventana",
+        "primavera": "mucha luz; sol de mañana, evitá el de la tarde"
+      },
+      "sunHours": {
+        "min": 1,
+        "max": 3
+      },
+      "water": {
+        "verano": 7,
+        "otono": 10,
+        "invierno": 14,
+        "primavera": 8
+      },
+      "outdoor": false
+    },
+    {
+      "id": "gomero",
+      "name": "gomero",
+      "aka": [
+        "ficus elastica",
+        "ficus robusta"
+      ],
+      "scientific": "Ficus elastica",
+      "cats": "toxic",
+      "catsNote": "savia irritante: boca, estómago y piel",
+      "light": {
+        "verano": "mucha luz; sol directo solo de mañana",
+        "otono": "muy luminoso; algo de sol directo le viene bien",
+        "invierno": "toda la luz posible, pegada a la ventana",
+        "primavera": "mucha luz; sol de mañana, evitá el de la tarde"
+      },
+      "sunHours": {
+        "min": 1,
+        "max": 4
+      },
+      "water": {
+        "verano": 7,
+        "otono": 10,
+        "invierno": 15,
+        "primavera": 8
+      },
+      "outdoor": false
+    },
+    {
+      "id": "ficus-benjamina",
+      "name": "ficus benjamina",
+      "aka": [
+        "benjamina",
+        "ficus"
+      ],
+      "scientific": "Ficus benjamina",
+      "cats": "toxic",
+      "catsNote": "savia irritante: boca, estómago y piel",
+      "light": {
+        "verano": "mucha luz; sol directo solo de mañana",
+        "otono": "muy luminoso; algo de sol directo le viene bien",
+        "invierno": "toda la luz posible, pegada a la ventana",
+        "primavera": "mucha luz; sol de mañana, evitá el de la tarde"
+      },
+      "sunHours": {
+        "min": 1,
+        "max": 3
+      },
+      "water": {
+        "verano": 5,
+        "otono": 8,
+        "invierno": 12,
+        "primavera": 6
+      },
+      "outdoor": false
+    },
+    {
+      "id": "ficus-trepador",
+      "name": "ficus trepador",
+      "aka": [
+        "ficus pumila",
+        "ficus rastrero"
+      ],
+      "scientific": "Ficus pumila",
+      "cats": "toxic",
+      "catsNote": "savia irritante: boca, estómago y piel",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 4,
+        "otono": 7,
+        "invierno": 10,
+        "primavera": 5
+      },
+      "outdoor": false
+    },
+    {
+      "id": "dracena-marginata",
+      "name": "dracena marginata",
+      "aka": [
+        "dracena",
+        "drácena"
+      ],
+      "scientific": "Dracaena marginata",
+      "cats": "toxic",
+      "catsNote": "saponinas: vómitos, babeo, pupilas dilatadas",
+      "light": {
+        "verano": "mucha luz; sol directo solo de mañana",
+        "otono": "muy luminoso; algo de sol directo le viene bien",
+        "invierno": "toda la luz posible, pegada a la ventana",
+        "primavera": "mucha luz; sol de mañana, evitá el de la tarde"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 2
+      },
+      "water": {
+        "verano": 8,
+        "otono": 12,
+        "invierno": 18,
+        "primavera": 10
+      },
+      "outdoor": false
+    },
+    {
+      "id": "palo-de-agua",
+      "name": "palo de agua",
+      "aka": [
+        "tronco del brasil",
+        "palo de brasil",
+        "dracena fragrans"
+      ],
+      "scientific": "Dracaena fragrans",
+      "cats": "toxic",
+      "catsNote": "saponinas: vómitos, babeo, pupilas dilatadas",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 8,
+        "otono": 12,
+        "invierno": 18,
+        "primavera": 10
+      },
+      "outdoor": false
+    },
+    {
+      "id": "bambu-de-la-suerte",
+      "name": "bambú de la suerte",
+      "aka": [
+        "lucky bamboo",
+        "dracena sanderiana"
+      ],
+      "scientific": "Dracaena sanderiana",
+      "cats": "toxic",
+      "catsNote": "saponinas: vómitos, babeo, pupilas dilatadas",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 0
+      },
+      "water": {
+        "verano": 7,
+        "otono": 10,
+        "invierno": 14,
+        "primavera": 8
+      },
+      "outdoor": false
+    },
+    {
+      "id": "yuca",
+      "name": "yuca",
+      "aka": [
+        "yucca",
+        "yuca elefante"
+      ],
+      "scientific": "Yucca gigantea",
+      "cats": "toxic",
+      "catsNote": "saponinas: vómitos y diarrea",
+      "light": {
+        "verano": "mucha luz; sol directo solo de mañana",
+        "otono": "muy luminoso; algo de sol directo le viene bien",
+        "invierno": "toda la luz posible, pegada a la ventana",
+        "primavera": "mucha luz; sol de mañana, evitá el de la tarde"
+      },
+      "sunHours": {
+        "min": 2,
+        "max": 6
+      },
+      "water": {
+        "verano": 10,
+        "otono": 15,
+        "invierno": 21,
+        "primavera": 12
+      },
+      "outdoor": false
+    },
+    {
+      "id": "cheflera",
+      "name": "cheflera",
+      "aka": [
+        "schefflera",
+        "árbol paraguas"
+      ],
+      "scientific": "Schefflera arboricola",
+      "cats": "toxic",
+      "catsNote": "irrita boca y estómago (oxalatos de calcio)",
+      "light": {
+        "verano": "mucha luz; sol directo solo de mañana",
+        "otono": "muy luminoso; algo de sol directo le viene bien",
+        "invierno": "toda la luz posible, pegada a la ventana",
+        "primavera": "mucha luz; sol de mañana, evitá el de la tarde"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 3
+      },
+      "water": {
+        "verano": 7,
+        "otono": 10,
+        "invierno": 14,
+        "primavera": 8
+      },
+      "outdoor": false
+    },
+    {
+      "id": "croton",
+      "name": "crotón",
+      "aka": [
+        "croton"
+      ],
+      "scientific": "Codiaeum variegatum",
+      "cats": "toxic",
+      "catsNote": "savia irritante: vómitos y diarrea",
+      "light": {
+        "verano": "mucha luz; sol directo solo de mañana",
+        "otono": "muy luminoso; algo de sol directo le viene bien",
+        "invierno": "toda la luz posible, pegada a la ventana",
+        "primavera": "mucha luz; sol de mañana, evitá el de la tarde"
+      },
+      "sunHours": {
+        "min": 2,
+        "max": 4
+      },
+      "water": {
+        "verano": 5,
+        "otono": 8,
+        "invierno": 12,
+        "primavera": 6
+      },
+      "outdoor": false
+    },
+    {
+      "id": "hiedra",
+      "name": "hiedra",
+      "aka": [
+        "hiedra inglesa",
+        "hedera"
+      ],
+      "scientific": "Hedera helix",
+      "cats": "toxic",
+      "catsNote": "saponinas: vómitos, babeo, diarrea",
+      "light": {
+        "verano": "media sombra; sol solo temprano a la mañana",
+        "otono": "sol suave de mañana, sombra a la tarde",
+        "invierno": "luz clara, resguardada de heladas y viento",
+        "primavera": "media sombra luminosa; evitá el sol de la tarde"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 3
+      },
+      "water": {
+        "verano": 5,
+        "otono": 8,
+        "invierno": 12,
+        "primavera": 6
+      },
+      "outdoor": true
+    },
+    {
+      "id": "helecho-esparrago",
+      "name": "helecho espárrago",
+      "aka": [
+        "esparraguera",
+        "asparagus",
+        "plumosa"
+      ],
+      "scientific": "Asparagus setaceus",
+      "cats": "toxic",
+      "catsNote": "bayas tóxicas; la savia irrita la piel",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 2
+      },
+      "water": {
+        "verano": 4,
+        "otono": 7,
+        "invierno": 10,
+        "primavera": 5
+      },
+      "outdoor": false
+    },
+    {
+      "id": "strelitzia",
+      "name": "strelitzia",
+      "aka": [
+        "ave del paraíso",
+        "estrelitzia"
+      ],
+      "scientific": "Strelitzia reginae",
+      "cats": "toxic",
+      "catsNote": "leve: náuseas y vómitos",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 3,
+        "max": 6
+      },
+      "water": {
+        "verano": 6,
+        "otono": 10,
+        "invierno": 15,
+        "primavera": 7
+      },
+      "outdoor": true
+    },
+    {
+      "id": "cica",
+      "name": "cica",
+      "aka": [
+        "cycas",
+        "palmera sagú"
+      ],
+      "scientific": "Cycas revoluta",
+      "cats": "toxic",
+      "catsNote": "MUY tóxica: daño hepático grave, sobre todo las semillas",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 3,
+        "max": 6
+      },
+      "water": {
+        "verano": 7,
+        "otono": 12,
+        "invierno": 20,
+        "primavera": 9
+      },
+      "outdoor": true
+    },
+    {
+      "id": "begonia",
+      "name": "begonia",
+      "aka": [
+        "begonia rex",
+        "begonia maculata"
+      ],
+      "scientific": "Begonia spp.",
+      "cats": "toxic",
+      "catsNote": "oxalatos (sobre todo raíz): irrita boca y estómago",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 4,
+        "otono": 7,
+        "invierno": 10,
+        "primavera": 5
+      },
+      "outdoor": false
+    },
+    {
+      "id": "kalanchoe",
+      "name": "kalanchoe",
+      "aka": [
+        "calanchoe"
+      ],
+      "scientific": "Kalanchoe blossfeldiana",
+      "cats": "toxic",
+      "catsNote": "glucósidos cardíacos: vómitos; raro, arritmias",
+      "light": {
+        "verano": "sol de mañana; protegela del sol fuerte de la tarde",
+        "otono": "pleno sol o la ventana más luminosa",
+        "invierno": "toda la luz posible, pegada a la ventana",
+        "primavera": "sol directo; aclimatala de a poco"
+      },
+      "sunHours": {
+        "min": 2,
+        "max": 4
+      },
+      "water": {
+        "verano": 10,
+        "otono": 14,
+        "invierno": 21,
+        "primavera": 12
+      },
+      "outdoor": false
+    },
+    {
+      "id": "aranto",
+      "name": "aranto",
+      "aka": [
+        "madre de miles",
+        "kalanchoe daigremontiana"
+      ],
+      "scientific": "Kalanchoe daigremontiana",
+      "cats": "toxic",
+      "catsNote": "glucósidos cardíacos: peligrosa si come mucho",
+      "light": {
+        "verano": "sol de mañana; protegela del sol fuerte de la tarde",
+        "otono": "pleno sol o la ventana más luminosa",
+        "invierno": "toda la luz posible, pegada a la ventana",
+        "primavera": "sol directo; aclimatala de a poco"
+      },
+      "sunHours": {
+        "min": 2,
+        "max": 5
+      },
+      "water": {
+        "verano": 10,
+        "otono": 14,
+        "invierno": 21,
+        "primavera": 12
+      },
+      "outdoor": true
+    },
+    {
+      "id": "arbol-de-jade",
+      "name": "árbol de jade",
+      "aka": [
+        "jade",
+        "crassula",
+        "árbol de la abundancia"
+      ],
+      "scientific": "Crassula ovata",
+      "cats": "toxic",
+      "catsNote": "vómitos, decaimiento, descoordinación",
+      "light": {
+        "verano": "sol de mañana; protegela del sol fuerte de la tarde",
+        "otono": "pleno sol o la ventana más luminosa",
+        "invierno": "toda la luz posible, pegada a la ventana",
+        "primavera": "sol directo; aclimatala de a poco"
+      },
+      "sunHours": {
+        "min": 3,
+        "max": 6
+      },
+      "water": {
+        "verano": 10,
+        "otono": 15,
+        "invierno": 25,
+        "primavera": 12
+      },
+      "outdoor": false
+    },
+    {
+      "id": "aloe",
+      "name": "aloe",
+      "aka": [
+        "aloe vera",
+        "sábila"
+      ],
+      "scientific": "Aloe vera",
+      "cats": "toxic",
+      "catsNote": "saponinas y antraquinonas: vómitos y diarrea",
+      "light": {
+        "verano": "sol de mañana; protegela del sol fuerte de la tarde",
+        "otono": "pleno sol o la ventana más luminosa",
+        "invierno": "toda la luz posible, pegada a la ventana",
+        "primavera": "sol directo; aclimatala de a poco"
+      },
+      "sunHours": {
+        "min": 3,
+        "max": 6
+      },
+      "water": {
+        "verano": 10,
+        "otono": 15,
+        "invierno": 25,
+        "primavera": 12
+      },
+      "outdoor": false
+    },
+    {
+      "id": "echeveria",
+      "name": "echeveria",
+      "aka": [
+        "rosa de piedra",
+        "flor de piedra"
+      ],
+      "scientific": "Echeveria spp.",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "sol de mañana; protegela del sol fuerte de la tarde",
+        "otono": "pleno sol o la ventana más luminosa",
+        "invierno": "toda la luz posible, pegada a la ventana",
+        "primavera": "sol directo; aclimatala de a poco"
+      },
+      "sunHours": {
+        "min": 3,
+        "max": 6
+      },
+      "water": {
+        "verano": 10,
+        "otono": 15,
+        "invierno": 25,
+        "primavera": 12
+      },
+      "outdoor": false
+    },
+    {
+      "id": "haworthia",
+      "name": "haworthia",
+      "aka": [
+        "haworthia cebra",
+        "haworthiopsis"
+      ],
+      "scientific": "Haworthiopsis fasciata",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 2
+      },
+      "water": {
+        "verano": 12,
+        "otono": 18,
+        "invierno": 28,
+        "primavera": 14
+      },
+      "outdoor": false
+    },
+    {
+      "id": "cola-de-burro",
+      "name": "cola de burro",
+      "aka": [
+        "sedum morganianum",
+        "rabo de burro"
+      ],
+      "scientific": "Sedum morganianum",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "sol de mañana; protegela del sol fuerte de la tarde",
+        "otono": "pleno sol o la ventana más luminosa",
+        "invierno": "toda la luz posible, pegada a la ventana",
+        "primavera": "sol directo; aclimatala de a poco"
+      },
+      "sunHours": {
+        "min": 2,
+        "max": 4
+      },
+      "water": {
+        "verano": 10,
+        "otono": 15,
+        "invierno": 25,
+        "primavera": 12
+      },
+      "outdoor": false
+    },
+    {
+      "id": "cactus-de-navidad",
+      "name": "cactus de navidad",
+      "aka": [
+        "santa teresita",
+        "schlumbergera"
+      ],
+      "scientific": "Schlumbergera truncata",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 2
+      },
+      "water": {
+        "verano": 6,
+        "otono": 9,
+        "invierno": 14,
+        "primavera": 8
+      },
+      "outdoor": false
+    },
+    {
+      "id": "collar-de-corazones",
+      "name": "collar de corazones",
+      "aka": [
+        "ceropegia",
+        "corazones enredados",
+        "string of hearts"
+      ],
+      "scientific": "Ceropegia woodii",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "mucha luz; sol directo solo de mañana",
+        "otono": "muy luminoso; algo de sol directo le viene bien",
+        "invierno": "toda la luz posible, pegada a la ventana",
+        "primavera": "mucha luz; sol de mañana, evitá el de la tarde"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 3
+      },
+      "water": {
+        "verano": 10,
+        "otono": 14,
+        "invierno": 21,
+        "primavera": 12
+      },
+      "outdoor": false
+    },
+    {
+      "id": "rosario",
+      "name": "rosario",
+      "aka": [
+        "collar de perlas",
+        "senecio",
+        "string of pearls"
+      ],
+      "scientific": "Curio rowleyanus",
+      "cats": "toxic",
+      "catsNote": "irrita boca; vómitos y diarrea (documentada, no figura en ASPCA)",
+      "light": {
+        "verano": "mucha luz; sol directo solo de mañana",
+        "otono": "muy luminoso; algo de sol directo le viene bien",
+        "invierno": "toda la luz posible, pegada a la ventana",
+        "primavera": "mucha luz; sol de mañana, evitá el de la tarde"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 3
+      },
+      "water": {
+        "verano": 10,
+        "otono": 14,
+        "invierno": 21,
+        "primavera": 12
+      },
+      "outdoor": false
+    },
+    {
+      "id": "corona-de-cristo",
+      "name": "corona de cristo",
+      "aka": [
+        "corona de espinas",
+        "euphorbia milii"
+      ],
+      "scientific": "Euphorbia milii",
+      "cats": "toxic",
+      "catsNote": "látex irritante: boca, estómago y ojos",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 3,
+        "max": 6
+      },
+      "water": {
+        "verano": 8,
+        "otono": 12,
+        "invierno": 20,
+        "primavera": 10
+      },
+      "outdoor": true
+    },
+    {
+      "id": "estrella-federal",
+      "name": "estrella federal",
+      "aka": [
+        "poinsettia",
+        "flor de pascua"
+      ],
+      "scientific": "Euphorbia pulcherrima",
+      "cats": "toxic",
+      "catsNote": "leve: el látex irrita boca y estómago",
+      "light": {
+        "verano": "mucha luz; sol directo solo de mañana",
+        "otono": "muy luminoso; algo de sol directo le viene bien",
+        "invierno": "toda la luz posible, pegada a la ventana",
+        "primavera": "mucha luz; sol de mañana, evitá el de la tarde"
+      },
+      "sunHours": {
+        "min": 1,
+        "max": 3
+      },
+      "water": {
+        "verano": 5,
+        "otono": 7,
+        "invierno": 9,
+        "primavera": 6
+      },
+      "outdoor": false
+    },
+    {
+      "id": "hoya",
+      "name": "hoya",
+      "aka": [
+        "flor de cera",
+        "hoya carnosa"
+      ],
+      "scientific": "Hoya carnosa",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "mucha luz; sol directo solo de mañana",
+        "otono": "muy luminoso; algo de sol directo le viene bien",
+        "invierno": "toda la luz posible, pegada a la ventana",
+        "primavera": "mucha luz; sol de mañana, evitá el de la tarde"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 2
+      },
+      "water": {
+        "verano": 8,
+        "otono": 12,
+        "invierno": 18,
+        "primavera": 10
+      },
+      "outdoor": false
+    },
+    {
+      "id": "cinta",
+      "name": "cinta",
+      "aka": [
+        "lazo de amor",
+        "planta araña",
+        "chlorophytum"
+      ],
+      "scientific": "Chlorophytum comosum",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 5,
+        "otono": 8,
+        "invierno": 12,
+        "primavera": 6
+      },
+      "outdoor": false
+    },
+    {
+      "id": "helecho-boston",
+      "name": "helecho boston",
+      "aka": [
+        "helecho serrucho",
+        "nephrolepis",
+        "helecho espada"
+      ],
+      "scientific": "Nephrolepis exaltata",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz filtrada o media sombra; nunca sol directo",
+        "otono": "luz indirecta media, lejos de estufas",
+        "invierno": "cerca de la ventana pero sin sol directo",
+        "primavera": "luz filtrada y ambiente húmedo, sin sol directo"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 0
+      },
+      "water": {
+        "verano": 3,
+        "otono": 5,
+        "invierno": 7,
+        "primavera": 4
+      },
+      "outdoor": false
+    },
+    {
+      "id": "culantrillo",
+      "name": "culantrillo",
+      "aka": [
+        "helecho culantrillo",
+        "adiantum",
+        "cabello de venus"
+      ],
+      "scientific": "Adiantum raddianum",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz filtrada o media sombra; nunca sol directo",
+        "otono": "luz indirecta media, lejos de estufas",
+        "invierno": "cerca de la ventana pero sin sol directo",
+        "primavera": "luz filtrada y ambiente húmedo, sin sol directo"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 0
+      },
+      "water": {
+        "verano": 2,
+        "otono": 4,
+        "invierno": 6,
+        "primavera": 3
+      },
+      "outdoor": false
+    },
+    {
+      "id": "helecho-nido-de-ave",
+      "name": "helecho nido de ave",
+      "aka": [
+        "asplenium",
+        "nido de pájaro"
+      ],
+      "scientific": "Asplenium nidus",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz filtrada o media sombra; nunca sol directo",
+        "otono": "luz indirecta media, lejos de estufas",
+        "invierno": "cerca de la ventana pero sin sol directo",
+        "primavera": "luz filtrada y ambiente húmedo, sin sol directo"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 0
+      },
+      "water": {
+        "verano": 4,
+        "otono": 6,
+        "invierno": 9,
+        "primavera": 5
+      },
+      "outdoor": false
+    },
+    {
+      "id": "cuerno-de-alce",
+      "name": "cuerno de alce",
+      "aka": [
+        "platycerium",
+        "helecho cuerno de ciervo"
+      ],
+      "scientific": "Platycerium bifurcatum",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz filtrada o media sombra; nunca sol directo",
+        "otono": "luz indirecta media, lejos de estufas",
+        "invierno": "cerca de la ventana pero sin sol directo",
+        "primavera": "luz filtrada y ambiente húmedo, sin sol directo"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 0
+      },
+      "water": {
+        "verano": 5,
+        "otono": 8,
+        "invierno": 12,
+        "primavera": 6
+      },
+      "outdoor": false
+    },
+    {
+      "id": "calathea",
+      "name": "calathea",
+      "aka": [
+        "calatea",
+        "goeppertia"
+      ],
+      "scientific": "Goeppertia spp.",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz filtrada o media sombra; nunca sol directo",
+        "otono": "luz indirecta media, lejos de estufas",
+        "invierno": "cerca de la ventana pero sin sol directo",
+        "primavera": "luz filtrada y ambiente húmedo, sin sol directo"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 0
+      },
+      "water": {
+        "verano": 4,
+        "otono": 6,
+        "invierno": 9,
+        "primavera": 5
+      },
+      "outdoor": false
+    },
+    {
+      "id": "calathea-zebrina",
+      "name": "calathea zebrina",
+      "aka": [
+        "calatea cebra",
+        "planta cebra"
+      ],
+      "scientific": "Goeppertia zebrina",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz filtrada o media sombra; nunca sol directo",
+        "otono": "luz indirecta media, lejos de estufas",
+        "invierno": "cerca de la ventana pero sin sol directo",
+        "primavera": "luz filtrada y ambiente húmedo, sin sol directo"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 0
+      },
+      "water": {
+        "verano": 4,
+        "otono": 6,
+        "invierno": 9,
+        "primavera": 5
+      },
+      "outdoor": false
+    },
+    {
+      "id": "calathea-lancifolia",
+      "name": "calathea lancifolia",
+      "aka": [
+        "calathea insignis",
+        "planta serpiente de cascabel"
+      ],
+      "scientific": "Goeppertia insignis",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz filtrada o media sombra; nunca sol directo",
+        "otono": "luz indirecta media, lejos de estufas",
+        "invierno": "cerca de la ventana pero sin sol directo",
+        "primavera": "luz filtrada y ambiente húmedo, sin sol directo"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 0
+      },
+      "water": {
+        "verano": 4,
+        "otono": 6,
+        "invierno": 9,
+        "primavera": 5
+      },
+      "outdoor": false
+    },
+    {
+      "id": "calathea-makoyana",
+      "name": "calathea makoyana",
+      "aka": [
+        "planta pavo real",
+        "calatea pavo real"
+      ],
+      "scientific": "Goeppertia makoyana",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz filtrada o media sombra; nunca sol directo",
+        "otono": "luz indirecta media, lejos de estufas",
+        "invierno": "cerca de la ventana pero sin sol directo",
+        "primavera": "luz filtrada y ambiente húmedo, sin sol directo"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 0
+      },
+      "water": {
+        "verano": 4,
+        "otono": 6,
+        "invierno": 9,
+        "primavera": 5
+      },
+      "outdoor": false
+    },
+    {
+      "id": "maranta",
+      "name": "maranta",
+      "aka": [
+        "planta de la oración",
+        "planta que reza"
+      ],
+      "scientific": "Maranta leuconeura",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz filtrada o media sombra; nunca sol directo",
+        "otono": "luz indirecta media, lejos de estufas",
+        "invierno": "cerca de la ventana pero sin sol directo",
+        "primavera": "luz filtrada y ambiente húmedo, sin sol directo"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 0
+      },
+      "water": {
+        "verano": 4,
+        "otono": 6,
+        "invierno": 9,
+        "primavera": 5
+      },
+      "outdoor": false
+    },
+    {
+      "id": "ctenanthe",
+      "name": "ctenanthe",
+      "aka": [
+        "ctenante"
+      ],
+      "scientific": "Ctenanthe oppenheimiana",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz filtrada o media sombra; nunca sol directo",
+        "otono": "luz indirecta media, lejos de estufas",
+        "invierno": "cerca de la ventana pero sin sol directo",
+        "primavera": "luz filtrada y ambiente húmedo, sin sol directo"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 0
+      },
+      "water": {
+        "verano": 4,
+        "otono": 6,
+        "invierno": 9,
+        "primavera": 5
+      },
+      "outdoor": false
+    },
+    {
+      "id": "peperomia",
+      "name": "peperomia",
+      "aka": [
+        "peperomia obtusifolia",
+        "peperomia cara de bebé"
+      ],
+      "scientific": "Peperomia obtusifolia",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 8,
+        "otono": 12,
+        "invierno": 16,
+        "primavera": 10
+      },
+      "outdoor": false
+    },
+    {
+      "id": "peperomia-caperata",
+      "name": "peperomia caperata",
+      "aka": [
+        "peperomia rugosa"
+      ],
+      "scientific": "Peperomia caperata",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 7,
+        "otono": 10,
+        "invierno": 14,
+        "primavera": 8
+      },
+      "outdoor": false
+    },
+    {
+      "id": "peperomia-sandia",
+      "name": "peperomia sandía",
+      "aka": [
+        "peperomia argyreia",
+        "peperomia watermelon"
+      ],
+      "scientific": "Peperomia argyreia",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 7,
+        "otono": 10,
+        "invierno": 14,
+        "primavera": 8
+      },
+      "outdoor": false
+    },
+    {
+      "id": "pilea",
+      "name": "pilea",
+      "aka": [
+        "dinero chino",
+        "planta moneda china",
+        "pilea peperomioides"
+      ],
+      "scientific": "Pilea peperomioides",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 6,
+        "otono": 9,
+        "invierno": 12,
+        "primavera": 7
+      },
+      "outdoor": false
+    },
+    {
+      "id": "planta-de-aluminio",
+      "name": "planta de aluminio",
+      "aka": [
+        "árbol de la plata",
+        "pilea cadierei"
+      ],
+      "scientific": "Pilea cadierei",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 5,
+        "otono": 7,
+        "invierno": 10,
+        "primavera": 6
+      },
+      "outdoor": false
+    },
+    {
+      "id": "fitonia",
+      "name": "fitonia",
+      "aka": [
+        "fittonia",
+        "planta mosaico"
+      ],
+      "scientific": "Fittonia albivenis",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz filtrada o media sombra; nunca sol directo",
+        "otono": "luz indirecta media, lejos de estufas",
+        "invierno": "cerca de la ventana pero sin sol directo",
+        "primavera": "luz filtrada y ambiente húmedo, sin sol directo"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 0
+      },
+      "water": {
+        "verano": 3,
+        "otono": 5,
+        "invierno": 7,
+        "primavera": 4
+      },
+      "outdoor": false
+    },
+    {
+      "id": "hipoestes",
+      "name": "hipoestes",
+      "aka": [
+        "hypoestes",
+        "planta salpicada"
+      ],
+      "scientific": "Hypoestes phyllostachya",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 2
+      },
+      "water": {
+        "verano": 4,
+        "otono": 6,
+        "invierno": 9,
+        "primavera": 5
+      },
+      "outdoor": false
+    },
+    {
+      "id": "aspidistra",
+      "name": "aspidistra",
+      "aka": [
+        "pilistra",
+        "planta de hierro"
+      ],
+      "scientific": "Aspidistra elatior",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz filtrada o media sombra; nunca sol directo",
+        "otono": "luz indirecta media, lejos de estufas",
+        "invierno": "cerca de la ventana pero sin sol directo",
+        "primavera": "luz filtrada y ambiente húmedo, sin sol directo"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 0
+      },
+      "water": {
+        "verano": 7,
+        "otono": 10,
+        "invierno": 15,
+        "primavera": 8
+      },
+      "outdoor": false
+    },
+    {
+      "id": "planta-del-dinero",
+      "name": "planta del dinero",
+      "aka": [
+        "plectranthus",
+        "hiedra sueca"
+      ],
+      "scientific": "Plectranthus verticillatus",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA (como hiedra sueca)",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 2
+      },
+      "water": {
+        "verano": 5,
+        "otono": 7,
+        "invierno": 10,
+        "primavera": 6
+      },
+      "outdoor": false
+    },
+    {
+      "id": "orquidea",
+      "name": "orquídea",
+      "aka": [
+        "phalaenopsis",
+        "orquídea mariposa"
+      ],
+      "scientific": "Phalaenopsis spp.",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz filtrada (detrás de cortina); sin sol directo",
+        "otono": "luz indirecta brillante, junto a la ventana",
+        "invierno": "ventana luminosa; sol suave de mañana está bien",
+        "primavera": "luz filtrada brillante; sin sol de la tarde"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 0
+      },
+      "water": {
+        "verano": 7,
+        "otono": 10,
+        "invierno": 14,
+        "primavera": 8
+      },
+      "outdoor": false
+    },
+    {
+      "id": "violeta-africana",
+      "name": "violeta africana",
+      "aka": [
+        "saintpaulia",
+        "violeta"
+      ],
+      "scientific": "Saintpaulia ionantha",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz filtrada (detrás de cortina); sin sol directo",
+        "otono": "luz indirecta brillante, junto a la ventana",
+        "invierno": "ventana luminosa; sol suave de mañana está bien",
+        "primavera": "luz filtrada brillante; sin sol de la tarde"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 0
+      },
+      "water": {
+        "verano": 5,
+        "otono": 7,
+        "invierno": 10,
+        "primavera": 6
+      },
+      "outdoor": false
+    },
+    {
+      "id": "gloxinia",
+      "name": "gloxinia",
+      "aka": [
+        "sinningia"
+      ],
+      "scientific": "Sinningia speciosa",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz filtrada (detrás de cortina); sin sol directo",
+        "otono": "luz indirecta brillante, junto a la ventana",
+        "invierno": "ventana luminosa; sol suave de mañana está bien",
+        "primavera": "luz filtrada brillante; sin sol de la tarde"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 0
+      },
+      "water": {
+        "verano": 4,
+        "otono": 6,
+        "invierno": 12,
+        "primavera": 5
+      },
+      "outdoor": false
+    },
+    {
+      "id": "bromelia",
+      "name": "bromelia",
+      "aka": [
+        "guzmania"
+      ],
+      "scientific": "Guzmania lingulata",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 6,
+        "otono": 9,
+        "invierno": 14,
+        "primavera": 8
+      },
+      "outdoor": false
+    },
+    {
+      "id": "areca",
+      "name": "areca",
+      "aka": [
+        "palmera areca",
+        "dypsis"
+      ],
+      "scientific": "Dypsis lutescens",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "mucha luz; sol directo solo de mañana",
+        "otono": "muy luminoso; algo de sol directo le viene bien",
+        "invierno": "toda la luz posible, pegada a la ventana",
+        "primavera": "mucha luz; sol de mañana, evitá el de la tarde"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 2
+      },
+      "water": {
+        "verano": 5,
+        "otono": 8,
+        "invierno": 12,
+        "primavera": 6
+      },
+      "outdoor": false
+    },
+    {
+      "id": "kentia",
+      "name": "kentia",
+      "aka": [
+        "palmera kentia",
+        "howea"
+      ],
+      "scientific": "Howea forsteriana",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 7,
+        "otono": 10,
+        "invierno": 15,
+        "primavera": 8
+      },
+      "outdoor": false
+    },
+    {
+      "id": "palmera-de-salon",
+      "name": "palmera de salón",
+      "aka": [
+        "chamaedorea",
+        "camedorea",
+        "palmerita"
+      ],
+      "scientific": "Chamaedorea elegans",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 6,
+        "otono": 9,
+        "invierno": 13,
+        "primavera": 7
+      },
+      "outdoor": false
+    },
+    {
+      "id": "palmera-bambu",
+      "name": "palmera bambú",
+      "aka": [
+        "chamaedorea seifrizii"
+      ],
+      "scientific": "Chamaedorea seifrizii",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 5,
+        "otono": 8,
+        "invierno": 12,
+        "primavera": 6
+      },
+      "outdoor": false
+    },
+    {
+      "id": "rhapis",
+      "name": "rhapis",
+      "aka": [
+        "palmera rhapis",
+        "palmera dama"
+      ],
+      "scientific": "Rhapis excelsa",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 6,
+        "otono": 9,
+        "invierno": 14,
+        "primavera": 7
+      },
+      "outdoor": false
+    },
+    {
+      "id": "pata-de-elefante",
+      "name": "pata de elefante",
+      "aka": [
+        "beaucarnea",
+        "nolina",
+        "palmera cola de caballo"
+      ],
+      "scientific": "Beaucarnea recurvata",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "mucha luz; sol directo solo de mañana",
+        "otono": "muy luminoso; algo de sol directo le viene bien",
+        "invierno": "toda la luz posible, pegada a la ventana",
+        "primavera": "mucha luz; sol de mañana, evitá el de la tarde"
+      },
+      "sunHours": {
+        "min": 2,
+        "max": 6
+      },
+      "water": {
+        "verano": 12,
+        "otono": 18,
+        "invierno": 28,
+        "primavera": 14
+      },
+      "outdoor": false
+    },
+    {
+      "id": "hierba-gatera",
+      "name": "hierba gatera",
+      "aka": [
+        "nepeta",
+        "catnip",
+        "menta de gato"
+      ],
+      "scientific": "Nepeta cataria",
+      "cats": "toxic",
+      "catsNote": "ASPCA: levemente tóxica en exceso (vómitos, diarrea); en poca cantidad es un premio",
+      "light": {
+        "verano": "sol de mañana y sombra en la siesta",
+        "otono": "sol directo varias horas",
+        "invierno": "el lugar más soleado; protegela de heladas",
+        "primavera": "sol de mañana, 4 a 6 horas"
+      },
+      "sunHours": {
+        "min": 3,
+        "max": 6
+      },
+      "water": {
+        "verano": 3,
+        "otono": 5,
+        "invierno": 8,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "albahaca",
+      "name": "albahaca",
+      "aka": [
+        "albahaca genovesa"
+      ],
+      "scientific": "Ocimum basilicum",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 4,
+        "max": 8
+      },
+      "water": {
+        "verano": 2,
+        "otono": 4,
+        "invierno": 6,
+        "primavera": 3
+      },
+      "outdoor": true
+    },
+    {
+      "id": "romero",
+      "name": "romero",
+      "aka": [],
+      "scientific": "Salvia rosmarinus",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 4,
+        "max": 8
+      },
+      "water": {
+        "verano": 5,
+        "otono": 8,
+        "invierno": 12,
+        "primavera": 6
+      },
+      "outdoor": true
+    },
+    {
+      "id": "lavanda",
+      "name": "lavanda",
+      "aka": [
+        "lavándula",
+        "espliego"
+      ],
+      "scientific": "Lavandula angustifolia",
+      "cats": "toxic",
+      "catsNote": "linalool: náuseas y vómitos",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 5,
+        "max": 8
+      },
+      "water": {
+        "verano": 5,
+        "otono": 9,
+        "invierno": 14,
+        "primavera": 7
+      },
+      "outdoor": true
+    },
+    {
+      "id": "menta",
+      "name": "menta",
+      "aka": [
+        "hierbabuena",
+        "yerba buena"
+      ],
+      "scientific": "Mentha spp.",
+      "cats": "toxic",
+      "catsNote": "aceites esenciales: vómitos y diarrea",
+      "light": {
+        "verano": "sol de mañana y sombra en la siesta",
+        "otono": "sol directo varias horas",
+        "invierno": "el lugar más soleado; protegela de heladas",
+        "primavera": "sol de mañana, 4 a 6 horas"
+      },
+      "sunHours": {
+        "min": 2,
+        "max": 5
+      },
+      "water": {
+        "verano": 2,
+        "otono": 4,
+        "invierno": 6,
+        "primavera": 3
+      },
+      "outdoor": true
+    },
+    {
+      "id": "oregano",
+      "name": "orégano",
+      "aka": [],
+      "scientific": "Origanum vulgare",
+      "cats": "toxic",
+      "catsNote": "aceites esenciales: vómitos y diarrea leves",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 4,
+        "max": 8
+      },
+      "water": {
+        "verano": 4,
+        "otono": 7,
+        "invierno": 10,
+        "primavera": 5
+      },
+      "outdoor": true
+    },
+    {
+      "id": "perejil",
+      "name": "perejil",
+      "aka": [],
+      "scientific": "Petroselinum crispum",
+      "cats": "toxic",
+      "catsNote": "furanocumarinas: fotosensibilidad en la piel",
+      "light": {
+        "verano": "sol de mañana y sombra en la siesta",
+        "otono": "sol directo varias horas",
+        "invierno": "el lugar más soleado; protegela de heladas",
+        "primavera": "sol de mañana, 4 a 6 horas"
+      },
+      "sunHours": {
+        "min": 3,
+        "max": 6
+      },
+      "water": {
+        "verano": 2,
+        "otono": 4,
+        "invierno": 6,
+        "primavera": 3
+      },
+      "outdoor": true
+    },
+    {
+      "id": "cedron",
+      "name": "cedrón",
+      "aka": [
+        "hierba luisa",
+        "verbena de limón"
+      ],
+      "scientific": "Aloysia citrodora",
+      "cats": "toxic",
+      "catsNote": "aceites esenciales: vómitos y diarrea",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 4,
+        "max": 8
+      },
+      "water": {
+        "verano": 4,
+        "otono": 7,
+        "invierno": 12,
+        "primavera": 5
+      },
+      "outdoor": true
+    },
+    {
+      "id": "melisa",
+      "name": "melisa",
+      "aka": [
+        "toronjil",
+        "bálsamo de limón"
+      ],
+      "scientific": "Melissa officinalis",
+      "cats": "toxic",
+      "catsNote": "aceites esenciales: vómitos y diarrea",
+      "light": {
+        "verano": "sol de mañana y sombra en la siesta",
+        "otono": "sol directo varias horas",
+        "invierno": "el lugar más soleado; protegela de heladas",
+        "primavera": "sol de mañana, 4 a 6 horas"
+      },
+      "sunHours": {
+        "min": 3,
+        "max": 6
+      },
+      "water": {
+        "verano": 3,
+        "otono": 5,
+        "invierno": 8,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "ciboulette",
+      "name": "ciboulette",
+      "aka": [
+        "cebollín",
+        "cebollino"
+      ],
+      "scientific": "Allium schoenoprasum",
+      "cats": "toxic",
+      "catsNote": "daña los glóbulos rojos (anemia); evitala del todo",
+      "light": {
+        "verano": "sol de mañana y sombra en la siesta",
+        "otono": "sol directo varias horas",
+        "invierno": "el lugar más soleado; protegela de heladas",
+        "primavera": "sol de mañana, 4 a 6 horas"
+      },
+      "sunHours": {
+        "min": 4,
+        "max": 6
+      },
+      "water": {
+        "verano": 3,
+        "otono": 5,
+        "invierno": 8,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "frutilla",
+      "name": "frutilla",
+      "aka": [
+        "fresa"
+      ],
+      "scientific": "Fragaria × ananassa",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 4,
+        "max": 8
+      },
+      "water": {
+        "verano": 2,
+        "otono": 4,
+        "invierno": 7,
+        "primavera": 3
+      },
+      "outdoor": true
+    },
+    {
+      "id": "tomate",
+      "name": "tomate",
+      "aka": [
+        "tomate cherry",
+        "tomatito"
+      ],
+      "scientific": "Solanum lycopersicum",
+      "cats": "toxic",
+      "catsNote": "solanina en hojas y tallos: vómitos, decaimiento",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 6,
+        "max": 8
+      },
+      "water": {
+        "verano": 2,
+        "otono": 4,
+        "invierno": 7,
+        "primavera": 3
+      },
+      "outdoor": true
+    },
+    {
+      "id": "limonero",
+      "name": "limonero",
+      "aka": [
+        "limón",
+        "citrus"
+      ],
+      "scientific": "Citrus limon",
+      "cats": "toxic",
+      "catsNote": "aceites y psoralenos: vómitos, fotosensibilidad",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 5,
+        "max": 8
+      },
+      "water": {
+        "verano": 4,
+        "otono": 7,
+        "invierno": 12,
+        "primavera": 5
+      },
+      "outdoor": true
+    },
+    {
+      "id": "rosa",
+      "name": "rosa",
+      "aka": [
+        "rosal",
+        "mini rosa"
+      ],
+      "scientific": "Rosa spp.",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA (ojo con las espinas)",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 5,
+        "max": 8
+      },
+      "water": {
+        "verano": 3,
+        "otono": 5,
+        "invierno": 9,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "jazmin",
+      "name": "jazmín",
+      "aka": [
+        "jazmín blanco",
+        "jasminum"
+      ],
+      "scientific": "Jasminum polyanthum",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA (el del cabo y el paraguayo sí son tóxicos)",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 3,
+        "max": 6
+      },
+      "water": {
+        "verano": 3,
+        "otono": 6,
+        "invierno": 10,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "jazmin-del-cabo",
+      "name": "jazmín del cabo",
+      "aka": [
+        "gardenia"
+      ],
+      "scientific": "Gardenia jasminoides",
+      "cats": "toxic",
+      "catsNote": "leve: vómitos y diarrea",
+      "light": {
+        "verano": "media sombra; sol solo temprano a la mañana",
+        "otono": "sol suave de mañana, sombra a la tarde",
+        "invierno": "luz clara, resguardada de heladas y viento",
+        "primavera": "media sombra luminosa; evitá el sol de la tarde"
+      },
+      "sunHours": {
+        "min": 2,
+        "max": 4
+      },
+      "water": {
+        "verano": 3,
+        "otono": 6,
+        "invierno": 10,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "jazmin-paraguayo",
+      "name": "jazmín paraguayo",
+      "aka": [
+        "brunfelsia",
+        "jazmín azul"
+      ],
+      "scientific": "Brunfelsia pauciflora",
+      "cats": "toxic",
+      "catsNote": "MUY tóxica: temblores y convulsiones",
+      "light": {
+        "verano": "media sombra; sol solo temprano a la mañana",
+        "otono": "sol suave de mañana, sombra a la tarde",
+        "invierno": "luz clara, resguardada de heladas y viento",
+        "primavera": "media sombra luminosa; evitá el sol de la tarde"
+      },
+      "sunHours": {
+        "min": 2,
+        "max": 5
+      },
+      "water": {
+        "verano": 3,
+        "otono": 6,
+        "invierno": 10,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "santa-rita",
+      "name": "santa rita",
+      "aka": [
+        "buganvilia",
+        "bougainvillea"
+      ],
+      "scientific": "Bougainvillea spectabilis",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 5,
+        "max": 8
+      },
+      "water": {
+        "verano": 4,
+        "otono": 7,
+        "invierno": 12,
+        "primavera": 5
+      },
+      "outdoor": true
+    },
+    {
+      "id": "petunia",
+      "name": "petunia",
+      "aka": [],
+      "scientific": "Petunia × atkinsiana",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 5,
+        "max": 8
+      },
+      "water": {
+        "verano": 2,
+        "otono": 4,
+        "invierno": 7,
+        "primavera": 3
+      },
+      "outdoor": true
+    },
+    {
+      "id": "malvon",
+      "name": "malvón",
+      "aka": [
+        "geranio",
+        "pelargonio"
+      ],
+      "scientific": "Pelargonium × hortorum",
+      "cats": "toxic",
+      "catsNote": "vómitos, falta de apetito, dermatitis",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 4,
+        "max": 8
+      },
+      "water": {
+        "verano": 3,
+        "otono": 6,
+        "invierno": 10,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "lantana",
+      "name": "lantana",
+      "aka": [
+        "bandera española",
+        "camará"
+      ],
+      "scientific": "Lantana camara",
+      "cats": "toxic",
+      "catsNote": "vómitos y diarrea; en exceso daña el hígado",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 5,
+        "max": 8
+      },
+      "water": {
+        "verano": 3,
+        "otono": 6,
+        "invierno": 10,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "laurel-de-jardin",
+      "name": "laurel de jardín",
+      "aka": [
+        "adelfa",
+        "laurel rosa"
+      ],
+      "scientific": "Nerium oleander",
+      "cats": "toxic",
+      "catsNote": "MUY tóxica: glucósidos cardíacos, puede ser mortal",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 5,
+        "max": 8
+      },
+      "water": {
+        "verano": 4,
+        "otono": 7,
+        "invierno": 12,
+        "primavera": 5
+      },
+      "outdoor": true
+    },
+    {
+      "id": "hortensia",
+      "name": "hortensia",
+      "aka": [
+        "hydrangea"
+      ],
+      "scientific": "Hydrangea macrophylla",
+      "cats": "toxic",
+      "catsNote": "glucósidos cianogénicos: vómitos y diarrea",
+      "light": {
+        "verano": "media sombra; sol solo temprano a la mañana",
+        "otono": "sol suave de mañana, sombra a la tarde",
+        "invierno": "luz clara, resguardada de heladas y viento",
+        "primavera": "media sombra luminosa; evitá el sol de la tarde"
+      },
+      "sunHours": {
+        "min": 1,
+        "max": 3
+      },
+      "water": {
+        "verano": 2,
+        "otono": 4,
+        "invierno": 8,
+        "primavera": 3
+      },
+      "outdoor": true
+    },
+    {
+      "id": "azalea",
+      "name": "azalea",
+      "aka": [],
+      "scientific": "Rhododendron simsii",
+      "cats": "toxic",
+      "catsNote": "grayanotoxinas: vómitos, debilidad, arritmias",
+      "light": {
+        "verano": "media sombra; sol solo temprano a la mañana",
+        "otono": "sol suave de mañana, sombra a la tarde",
+        "invierno": "luz clara, resguardada de heladas y viento",
+        "primavera": "media sombra luminosa; evitá el sol de la tarde"
+      },
+      "sunHours": {
+        "min": 1,
+        "max": 3
+      },
+      "water": {
+        "verano": 3,
+        "otono": 5,
+        "invierno": 7,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "camelia",
+      "name": "camelia",
+      "aka": [
+        "camellia"
+      ],
+      "scientific": "Camellia japonica",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "media sombra; sol solo temprano a la mañana",
+        "otono": "sol suave de mañana, sombra a la tarde",
+        "invierno": "luz clara, resguardada de heladas y viento",
+        "primavera": "media sombra luminosa; evitá el sol de la tarde"
+      },
+      "sunHours": {
+        "min": 1,
+        "max": 3
+      },
+      "water": {
+        "verano": 3,
+        "otono": 6,
+        "invierno": 8,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "fucsia",
+      "name": "fucsia",
+      "aka": [
+        "aljaba",
+        "fuchsia"
+      ],
+      "scientific": "Fuchsia × hybrida",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "media sombra; sol solo temprano a la mañana",
+        "otono": "sol suave de mañana, sombra a la tarde",
+        "invierno": "luz clara, resguardada de heladas y viento",
+        "primavera": "media sombra luminosa; evitá el sol de la tarde"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 2
+      },
+      "water": {
+        "verano": 2,
+        "otono": 4,
+        "invierno": 8,
+        "primavera": 3
+      },
+      "outdoor": true
+    },
+    {
+      "id": "alegria-del-hogar",
+      "name": "alegría del hogar",
+      "aka": [
+        "impatiens",
+        "alegría"
+      ],
+      "scientific": "Impatiens walleriana",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "media sombra; sol solo temprano a la mañana",
+        "otono": "sol suave de mañana, sombra a la tarde",
+        "invierno": "luz clara, resguardada de heladas y viento",
+        "primavera": "media sombra luminosa; evitá el sol de la tarde"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 2
+      },
+      "water": {
+        "verano": 2,
+        "otono": 4,
+        "invierno": 7,
+        "primavera": 3
+      },
+      "outdoor": true
+    },
+    {
+      "id": "gerbera",
+      "name": "gerbera",
+      "aka": [],
+      "scientific": "Gerbera jamesonii",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 3,
+        "max": 6
+      },
+      "water": {
+        "verano": 3,
+        "otono": 5,
+        "invierno": 8,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "clavel",
+      "name": "clavel",
+      "aka": [
+        "clavelina",
+        "dianthus"
+      ],
+      "scientific": "Dianthus caryophyllus",
+      "cats": "toxic",
+      "catsNote": "leve: vómitos y dermatitis",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 4,
+        "max": 8
+      },
+      "water": {
+        "verano": 3,
+        "otono": 6,
+        "invierno": 10,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "margarita",
+      "name": "margarita",
+      "aka": [
+        "margarita blanca"
+      ],
+      "scientific": "Leucanthemum vulgare",
+      "cats": "toxic",
+      "catsNote": "vómitos, babeo, dermatitis",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 4,
+        "max": 8
+      },
+      "water": {
+        "verano": 3,
+        "otono": 5,
+        "invierno": 9,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "crisantemo",
+      "name": "crisantemo",
+      "aka": [],
+      "scientific": "Chrysanthemum × morifolium",
+      "cats": "toxic",
+      "catsNote": "piretrinas: vómitos, babeo, descoordinación",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 3,
+        "max": 6
+      },
+      "water": {
+        "verano": 3,
+        "otono": 5,
+        "invierno": 9,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "coleo",
+      "name": "coleo",
+      "aka": [
+        "coleus",
+        "cóleo"
+      ],
+      "scientific": "Coleus scutellarioides",
+      "cats": "toxic",
+      "catsNote": "aceites esenciales: vómitos y diarrea",
+      "light": {
+        "verano": "media sombra; sol solo temprano a la mañana",
+        "otono": "sol suave de mañana, sombra a la tarde",
+        "invierno": "luz clara, resguardada de heladas y viento",
+        "primavera": "media sombra luminosa; evitá el sol de la tarde"
+      },
+      "sunHours": {
+        "min": 1,
+        "max": 3
+      },
+      "water": {
+        "verano": 3,
+        "otono": 5,
+        "invierno": 8,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "lirio",
+      "name": "lirio",
+      "aka": [
+        "azucena",
+        "lilium",
+        "lirio oriental",
+        "lirio de pascua"
+      ],
+      "scientific": "Lilium spp.",
+      "cats": "toxic",
+      "catsNote": "EXTREMADAMENTE tóxica: hoja, polen o agua del florero causan falla renal. No la tengas en casa",
+      "light": {
+        "verano": "media sombra; sol solo temprano a la mañana",
+        "otono": "sol suave de mañana, sombra a la tarde",
+        "invierno": "luz clara, resguardada de heladas y viento",
+        "primavera": "media sombra luminosa; evitá el sol de la tarde"
+      },
+      "sunHours": {
+        "min": 2,
+        "max": 4
+      },
+      "water": {
+        "verano": 4,
+        "otono": 7,
+        "invierno": 14,
+        "primavera": 5
+      },
+      "outdoor": true
+    },
+    {
+      "id": "hemerocalis",
+      "name": "hemerocalis",
+      "aka": [
+        "lirio de día",
+        "hemerocallis",
+        "lirio amarillo"
+      ],
+      "scientific": "Hemerocallis spp.",
+      "cats": "toxic",
+      "catsNote": "EXTREMADAMENTE tóxica: falla renal aguda aun con muy poca cantidad",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 4,
+        "max": 8
+      },
+      "water": {
+        "verano": 3,
+        "otono": 6,
+        "invierno": 14,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "cala",
+      "name": "cala",
+      "aka": [
+        "cala blanca",
+        "alcatraz"
+      ],
+      "scientific": "Zantedeschia aethiopica",
+      "cats": "toxic",
+      "catsNote": "irrita boca y estómago (oxalatos de calcio)",
+      "light": {
+        "verano": "media sombra; sol solo temprano a la mañana",
+        "otono": "sol suave de mañana, sombra a la tarde",
+        "invierno": "luz clara, resguardada de heladas y viento",
+        "primavera": "media sombra luminosa; evitá el sol de la tarde"
+      },
+      "sunHours": {
+        "min": 1,
+        "max": 4
+      },
+      "water": {
+        "verano": 3,
+        "otono": 5,
+        "invierno": 10,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "clivia",
+      "name": "clivia",
+      "aka": [],
+      "scientific": "Clivia miniata",
+      "cats": "toxic",
+      "catsNote": "alcaloides: vómitos, diarrea, babeo",
+      "light": {
+        "verano": "luz filtrada o media sombra; nunca sol directo",
+        "otono": "luz indirecta media, lejos de estufas",
+        "invierno": "cerca de la ventana pero sin sol directo",
+        "primavera": "luz filtrada y ambiente húmedo, sin sol directo"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 7,
+        "otono": 10,
+        "invierno": 21,
+        "primavera": 8
+      },
+      "outdoor": true
+    },
+    {
+      "id": "amarilis",
+      "name": "amarilis",
+      "aka": [
+        "amaryllis",
+        "hippeastrum"
+      ],
+      "scientific": "Hippeastrum spp.",
+      "cats": "toxic",
+      "catsNote": "bulbo tóxico: vómitos, babeo, temblores",
+      "light": {
+        "verano": "mucha luz; sol directo solo de mañana",
+        "otono": "muy luminoso; algo de sol directo le viene bien",
+        "invierno": "toda la luz posible, pegada a la ventana",
+        "primavera": "mucha luz; sol de mañana, evitá el de la tarde"
+      },
+      "sunHours": {
+        "min": 1,
+        "max": 3
+      },
+      "water": {
+        "verano": 5,
+        "otono": 8,
+        "invierno": 20,
+        "primavera": 6
+      },
+      "outdoor": false
+    },
+    {
+      "id": "ciclamen",
+      "name": "ciclamen",
+      "aka": [
+        "violeta de los alpes",
+        "cyclamen"
+      ],
+      "scientific": "Cyclamen persicum",
+      "cats": "toxic",
+      "catsNote": "saponinas (sobre todo el tubérculo): vómitos",
+      "light": {
+        "verano": "en reposo: lugar fresco y sombreado",
+        "otono": "luz indirecta brillante, ambiente fresco",
+        "invierno": "luz brillante y fresco; lejos de estufas",
+        "primavera": "luz indirecta; alejalo del calor"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 10,
+        "otono": 5,
+        "invierno": 4,
+        "primavera": 6
+      },
+      "outdoor": false
+    },
+    {
+      "id": "glicina",
+      "name": "glicina",
+      "aka": [
+        "glicinia",
+        "wisteria"
+      ],
+      "scientific": "Wisteria sinensis",
+      "cats": "toxic",
+      "catsNote": "semillas y vainas: vómitos y diarrea",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 5,
+        "max": 8
+      },
+      "water": {
+        "verano": 3,
+        "otono": 6,
+        "invierno": 12,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "calendula",
+      "name": "caléndula",
+      "aka": [
+        "calendula",
+        "maravilla"
+      ],
+      "scientific": "Calendula officinalis",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "sol de mañana; con mucho calor se agota",
+        "otono": "pleno sol; buena época para sembrarla",
+        "invierno": "pleno sol; florece con el fresco",
+        "primavera": "pleno sol, mínimo 5 horas"
+      },
+      "sunHours": {
+        "min": 4,
+        "max": 8
+      },
+      "water": {
+        "verano": 2,
+        "otono": 4,
+        "invierno": 6,
+        "primavera": 3
+      },
+      "outdoor": true
+    },
+    {
+      "id": "valeriana",
+      "name": "valeriana",
+      "aka": [
+        "valeriana officinalis"
+      ],
+      "scientific": "Valeriana officinalis",
+      "cats": "safe",
+      "catsNote": "no figura como tóxica; a muchos gatos los atrae y la mordisquean",
+      "light": {
+        "verano": "sol de mañana y sombra a la tarde",
+        "otono": "sol directo varias horas",
+        "invierno": "el lugar más soleado; protegela de heladas",
+        "primavera": "sol de mañana; sombra en las horas fuertes"
+      },
+      "sunHours": {
+        "min": 3,
+        "max": 6
+      },
+      "water": {
+        "verano": 3,
+        "otono": 5,
+        "invierno": 8,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "salvia-ornamental",
+      "name": "salvia ornamental",
+      "aka": [
+        "salvia roja",
+        "salvia splendens"
+      ],
+      "scientific": "Salvia splendens",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 4,
+        "max": 8
+      },
+      "water": {
+        "verano": 2,
+        "otono": 4,
+        "invierno": 7,
+        "primavera": 3
+      },
+      "outdoor": true
+    },
+    {
+      "id": "manzanilla",
+      "name": "manzanilla",
+      "aka": [
+        "camomila",
+        "chamomilla"
+      ],
+      "scientific": "Matricaria chamomilla",
+      "cats": "toxic",
+      "catsNote": "vómitos, diarrea, dermatitis; a la larga, sangrados",
+      "light": {
+        "verano": "sol de mañana; con mucho calor se seca",
+        "otono": "pleno sol; buena época para sembrarla",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 5 horas"
+      },
+      "sunHours": {
+        "min": 4,
+        "max": 8
+      },
+      "water": {
+        "verano": 3,
+        "otono": 5,
+        "invierno": 8,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "lemongrass",
+      "name": "lemongrass",
+      "aka": [
+        "pasto limón",
+        "pasto limon",
+        "cymbopogon",
+        "citronela"
+      ],
+      "scientific": "Cymbopogon citratus",
+      "cats": "toxic",
+      "catsNote": "aceites esenciales: vómitos y diarrea",
+      "light": {
+        "verano": "pleno sol; le encanta el calor",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; con frío se seca, cortala y esperá",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 5,
+        "max": 8
+      },
+      "water": {
+        "verano": 2,
+        "otono": 4,
+        "invierno": 10,
+        "primavera": 3
+      },
+      "outdoor": true
+    },
+    {
+      "id": "estragon",
+      "name": "estragón",
+      "aka": [
+        "estragon",
+        "tarragón"
+      ],
+      "scientific": "Artemisia dracunculus",
+      "cats": "toxic",
+      "catsNote": "aceites esenciales: vómitos y diarrea",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 4,
+        "max": 8
+      },
+      "water": {
+        "verano": 3,
+        "otono": 5,
+        "invierno": 10,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "laurel",
+      "name": "laurel",
+      "aka": [
+        "laurel de cocina",
+        "laurel común"
+      ],
+      "scientific": "Laurus nobilis",
+      "cats": "toxic",
+      "catsNote": "vómitos y diarrea",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 4,
+        "max": 8
+      },
+      "water": {
+        "verano": 4,
+        "otono": 7,
+        "invierno": 12,
+        "primavera": 5
+      },
+      "outdoor": true
+    },
+    {
+      "id": "verdeo",
+      "name": "cebolla de verdeo",
+      "aka": [
+        "verdeo",
+        "cebollita de verdeo"
+      ],
+      "scientific": "Allium fistulosum",
+      "cats": "toxic",
+      "catsNote": "Allium: daña los glóbulos rojos (anemia)",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 4,
+        "max": 8
+      },
+      "water": {
+        "verano": 2,
+        "otono": 4,
+        "invierno": 6,
+        "primavera": 3
+      },
+      "outdoor": true
+    },
+    {
+      "id": "ajo",
+      "name": "ajo",
+      "aka": [
+        "ajo de huerta"
+      ],
+      "scientific": "Allium sativum",
+      "cats": "toxic",
+      "catsNote": "Allium: daña los glóbulos rojos (anemia)",
+      "light": {
+        "verano": "pleno sol; al secarse las hojas, cosechá",
+        "otono": "pleno sol; época de plantar los dientes",
+        "invierno": "pleno sol; aguanta el frío",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 5,
+        "max": 8
+      },
+      "water": {
+        "verano": 5,
+        "otono": 6,
+        "invierno": 8,
+        "primavera": 5
+      },
+      "outdoor": true
+    },
+    {
+      "id": "palta",
+      "name": "palta",
+      "aka": [
+        "aguacate",
+        "palto",
+        "carozo de palta"
+      ],
+      "scientific": "Persea americana",
+      "cats": "toxic",
+      "catsNote": "persina: vómitos y diarrea",
+      "light": {
+        "verano": "luz brillante; sol directo solo de mañana",
+        "otono": "muy luminoso; algo de sol directo",
+        "invierno": "toda la luz posible; no tolera heladas",
+        "primavera": "luz brillante; sol de mañana"
+      },
+      "sunHours": {
+        "min": 2,
+        "max": 5
+      },
+      "water": {
+        "verano": 3,
+        "otono": 6,
+        "invierno": 10,
+        "primavera": 4
+      },
+      "outdoor": false
+    },
+    {
+      "id": "tulipan",
+      "name": "tulipán",
+      "aka": [
+        "tulipan",
+        "tulipa"
+      ],
+      "scientific": "Tulipa spp.",
+      "cats": "toxic",
+      "catsNote": "bulbo tóxico: vómitos, babeo, diarrea",
+      "light": {
+        "verano": "bulbo en reposo: lugar seco y a la sombra",
+        "otono": "plantá el bulbo a pleno sol o media sombra",
+        "invierno": "sol directo; aguanta el frío sin problema",
+        "primavera": "sol de mañana mientras florece"
+      },
+      "sunHours": {
+        "min": 4,
+        "max": 6
+      },
+      "water": {
+        "verano": 20,
+        "otono": 7,
+        "invierno": 7,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "narciso",
+      "name": "narciso",
+      "aka": [
+        "junquillo",
+        "daffodil"
+      ],
+      "scientific": "Narcissus spp.",
+      "cats": "toxic",
+      "catsNote": "bulbo muy tóxico: vómitos, babeo, arritmias",
+      "light": {
+        "verano": "bulbo en reposo: lugar seco y a la sombra",
+        "otono": "plantá el bulbo a pleno sol o media sombra",
+        "invierno": "sol directo; aguanta el frío sin problema",
+        "primavera": "sol de mañana mientras florece"
+      },
+      "sunHours": {
+        "min": 4,
+        "max": 6
+      },
+      "water": {
+        "verano": 20,
+        "otono": 7,
+        "invierno": 7,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "jacinto",
+      "name": "jacinto",
+      "aka": [
+        "hyacinthus"
+      ],
+      "scientific": "Hyacinthus orientalis",
+      "cats": "toxic",
+      "catsNote": "bulbo tóxico: vómitos, diarrea, temblores",
+      "light": {
+        "verano": "bulbo en reposo: lugar seco y a la sombra",
+        "otono": "plantá el bulbo a pleno sol o media sombra",
+        "invierno": "sol directo; aguanta el frío sin problema",
+        "primavera": "sol de mañana mientras florece"
+      },
+      "sunHours": {
+        "min": 3,
+        "max": 6
+      },
+      "water": {
+        "verano": 20,
+        "otono": 7,
+        "invierno": 7,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "gladiolo",
+      "name": "gladiolo",
+      "aka": [
+        "gladiolos",
+        "espadilla"
+      ],
+      "scientific": "Gladiolus spp.",
+      "cats": "toxic",
+      "catsNote": "bulbo tóxico: vómitos, babeo, diarrea",
+      "light": {
+        "verano": "pleno sol; tutorala si se inclina",
+        "otono": "al secarse, sacá y guardá el bulbo",
+        "invierno": "bulbo en reposo, guardado en seco",
+        "primavera": "plantá el bulbo a pleno sol"
+      },
+      "sunHours": {
+        "min": 5,
+        "max": 8
+      },
+      "water": {
+        "verano": 3,
+        "otono": 10,
+        "invierno": 30,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "iris",
+      "name": "iris",
+      "aka": [
+        "lirio azul",
+        "lirio cárdeno"
+      ],
+      "scientific": "Iris germanica",
+      "cats": "toxic",
+      "catsNote": "rizoma tóxico: vómitos, babeo, diarrea",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 4,
+        "max": 8
+      },
+      "water": {
+        "verano": 5,
+        "otono": 8,
+        "invierno": 14,
+        "primavera": 5
+      },
+      "outdoor": true
+    },
+    {
+      "id": "fresia",
+      "name": "fresia",
+      "aka": [
+        "freesia",
+        "fresias"
+      ],
+      "scientific": "Freesia spp.",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "bulbo en reposo: lugar seco y a la sombra",
+        "otono": "plantá el bulbo a pleno sol",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "sol de mañana mientras florece"
+      },
+      "sunHours": {
+        "min": 4,
+        "max": 6
+      },
+      "water": {
+        "verano": 20,
+        "otono": 6,
+        "invierno": 6,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "dalia",
+      "name": "dalia",
+      "aka": [
+        "dahlia"
+      ],
+      "scientific": "Dahlia spp.",
+      "cats": "toxic",
+      "catsNote": "vómitos leves y dermatitis",
+      "light": {
+        "verano": "pleno sol; sombra en la siesta si hace calor",
+        "otono": "pleno sol; al secarse, cortá los tallos",
+        "invierno": "tubérculo en reposo; casi sin riego",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 5,
+        "max": 8
+      },
+      "water": {
+        "verano": 2,
+        "otono": 5,
+        "invierno": 30,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "girasol",
+      "name": "girasol",
+      "aka": [
+        "helianthus"
+      ],
+      "scientific": "Helianthus annuus",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "pleno sol todo el día",
+        "otono": "pleno sol; termina su ciclo",
+        "invierno": "fuera de temporada: sembralo en primavera",
+        "primavera": "pleno sol; época de siembra"
+      },
+      "sunHours": {
+        "min": 6,
+        "max": 8
+      },
+      "water": {
+        "verano": 2,
+        "otono": 4,
+        "invierno": 10,
+        "primavera": 3
+      },
+      "outdoor": true
+    },
+    {
+      "id": "conejito",
+      "name": "conejito",
+      "aka": [
+        "boca de dragón",
+        "boca de dragon",
+        "antirrhinum"
+      ],
+      "scientific": "Antirrhinum majus",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 4,
+        "max": 8
+      },
+      "water": {
+        "verano": 3,
+        "otono": 4,
+        "invierno": 7,
+        "primavera": 3
+      },
+      "outdoor": true
+    },
+    {
+      "id": "celosia",
+      "name": "celosia",
+      "aka": [
+        "cresta de gallo",
+        "plumero"
+      ],
+      "scientific": "Celosia argentea",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "pleno sol; le gusta el calor",
+        "otono": "pleno sol, el lugar más soleado",
+        "invierno": "no tolera el frío; suele ser anual",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 5,
+        "max": 8
+      },
+      "water": {
+        "verano": 2,
+        "otono": 4,
+        "invierno": 8,
+        "primavera": 3
+      },
+      "outdoor": true
+    },
+    {
+      "id": "primula",
+      "name": "prímula",
+      "aka": [
+        "primula",
+        "primavera",
+        "primula vulgaris"
+      ],
+      "scientific": "Primula vulgaris",
+      "cats": "toxic",
+      "catsNote": "vómitos leves",
+      "light": {
+        "verano": "sombra; el calor la agota",
+        "otono": "media sombra luminosa",
+        "invierno": "sol suave; florece con el frío",
+        "primavera": "media sombra; sol solo temprano"
+      },
+      "sunHours": {
+        "min": 1,
+        "max": 3
+      },
+      "water": {
+        "verano": 3,
+        "otono": 5,
+        "invierno": 6,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "vinca",
+      "name": "vinca",
+      "aka": [
+        "vinca rosea",
+        "catharanthus"
+      ],
+      "scientific": "Catharanthus roseus",
+      "cats": "toxic",
+      "catsNote": "alcaloides: vómitos, temblores, convulsiones",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 4,
+        "max": 8
+      },
+      "water": {
+        "verano": 3,
+        "otono": 5,
+        "invierno": 9,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "heliotropo",
+      "name": "heliotropo",
+      "aka": [
+        "heliotropium"
+      ],
+      "scientific": "Heliotropium arborescens",
+      "cats": "toxic",
+      "catsNote": "alcaloides: vómitos y daño hepático",
+      "light": {
+        "verano": "sol de mañana y sombra a la tarde",
+        "otono": "sol directo varias horas",
+        "invierno": "el lugar más soleado; protegela de heladas",
+        "primavera": "sol de mañana; sombra en las horas fuertes"
+      },
+      "sunHours": {
+        "min": 3,
+        "max": 6
+      },
+      "water": {
+        "verano": 2,
+        "otono": 4,
+        "invierno": 7,
+        "primavera": 3
+      },
+      "outdoor": true
+    },
+    {
+      "id": "floripondio",
+      "name": "floripondio",
+      "aka": [
+        "brugmansia",
+        "trompeta de ángel",
+        "datura"
+      ],
+      "scientific": "Brugmansia spp.",
+      "cats": "toxic",
+      "catsNote": "muy tóxica: pupilas dilatadas, taquicardia",
+      "light": {
+        "verano": "sol de mañana y sombra a la tarde",
+        "otono": "sol directo varias horas",
+        "invierno": "el lugar más soleado; protegela de heladas",
+        "primavera": "sol de mañana; sombra en las horas fuertes"
+      },
+      "sunHours": {
+        "min": 3,
+        "max": 6
+      },
+      "water": {
+        "verano": 2,
+        "otono": 4,
+        "invierno": 8,
+        "primavera": 3
+      },
+      "outdoor": true
+    },
+    {
+      "id": "achira",
+      "name": "achira",
+      "aka": [
+        "canna",
+        "caña de las indias"
+      ],
+      "scientific": "Canna indica",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "pleno sol; en ola de calor, sombra en la siesta",
+        "otono": "pleno sol, el lugar más soleado del balcón",
+        "invierno": "pleno sol; protegela de heladas fuertes",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 5,
+        "max": 8
+      },
+      "water": {
+        "verano": 2,
+        "otono": 4,
+        "invierno": 12,
+        "primavera": 3
+      },
+      "outdoor": true
+    },
+    {
+      "id": "hibisco",
+      "name": "hibisco",
+      "aka": [
+        "rosa china",
+        "hibiscus"
+      ],
+      "scientific": "Hibiscus rosa-sinensis",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "pleno sol; mucha agua con calor",
+        "otono": "pleno sol, el lugar más soleado",
+        "invierno": "luz plena; no tolera heladas",
+        "primavera": "pleno sol, mínimo 5 horas"
+      },
+      "sunHours": {
+        "min": 4,
+        "max": 8
+      },
+      "water": {
+        "verano": 2,
+        "otono": 4,
+        "invierno": 8,
+        "primavera": 3
+      },
+      "outdoor": true
+    },
+    {
+      "id": "hosta",
+      "name": "hosta",
+      "aka": [
+        "funkia"
+      ],
+      "scientific": "Hosta spp.",
+      "cats": "toxic",
+      "catsNote": "saponinas: vómitos y diarrea",
+      "light": {
+        "verano": "sombra; el sol directo le quema las hojas",
+        "otono": "sombra luminosa; empieza a perder hojas",
+        "invierno": "en reposo; casi sin riego",
+        "primavera": "media sombra; solo sol temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 2
+      },
+      "water": {
+        "verano": 3,
+        "otono": 6,
+        "invierno": 20,
+        "primavera": 4
+      },
+      "outdoor": true
+    },
+    {
+      "id": "boj",
+      "name": "boj",
+      "aka": [
+        "buxus",
+        "boj común"
+      ],
+      "scientific": "Buxus sempervirens",
+      "cats": "toxic",
+      "catsNote": "vómitos y diarrea",
+      "light": {
+        "verano": "sol de mañana y sombra a la tarde",
+        "otono": "sol directo varias horas",
+        "invierno": "el lugar más soleado; protegela de heladas",
+        "primavera": "sol de mañana; sombra en las horas fuertes"
+      },
+      "sunHours": {
+        "min": 3,
+        "max": 8
+      },
+      "water": {
+        "verano": 4,
+        "otono": 7,
+        "invierno": 12,
+        "primavera": 5
+      },
+      "outdoor": true
+    },
+    {
+      "id": "nandina",
+      "name": "nandina",
+      "aka": [
+        "bambú sagrado",
+        "bambu sagrado"
+      ],
+      "scientific": "Nandina domestica",
+      "cats": "toxic",
+      "catsNote": "glucósidos cianogénicos: debilidad, convulsiones",
+      "light": {
+        "verano": "sol de mañana y sombra a la tarde",
+        "otono": "sol directo varias horas",
+        "invierno": "el lugar más soleado; protegela de heladas",
+        "primavera": "sol de mañana; sombra en las horas fuertes"
+      },
+      "sunHours": {
+        "min": 3,
+        "max": 8
+      },
+      "water": {
+        "verano": 4,
+        "otono": 7,
+        "invierno": 12,
+        "primavera": 5
+      },
+      "outdoor": true
+    },
+    {
+      "id": "pachira",
+      "name": "pachira",
+      "aka": [
+        "árbol del dinero",
+        "arbol del dinero",
+        "money tree"
+      ],
+      "scientific": "Pachira aquatica",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 2
+      },
+      "water": {
+        "verano": 7,
+        "otono": 10,
+        "invierno": 15,
+        "primavera": 8
+      },
+      "outdoor": false
+    },
+    {
+      "id": "planta-cebra",
+      "name": "planta cebra",
+      "aka": [
+        "afelandra",
+        "aphelandra"
+      ],
+      "scientific": "Aphelandra squarrosa",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 5,
+        "otono": 7,
+        "invierno": 10,
+        "primavera": 6
+      },
+      "outdoor": false
+    },
+    {
+      "id": "cordyline",
+      "name": "cordyline",
+      "aka": [
+        "dracena roja",
+        "cordiline",
+        "planta ti"
+      ],
+      "scientific": "Cordyline fruticosa",
+      "cats": "toxic",
+      "catsNote": "vómitos, decaimiento, pupilas dilatadas",
+      "light": {
+        "verano": "luz indirecta brillante; evitá el sol directo",
+        "otono": "luz indirecta brillante, cerca de una ventana",
+        "invierno": "toda la luz posible; sol suave de mañana está bien",
+        "primavera": "luz indirecta brillante; sol directo solo temprano"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 2
+      },
+      "water": {
+        "verano": 6,
+        "otono": 9,
+        "invierno": 14,
+        "primavera": 7
+      },
+      "outdoor": false
+    },
+    {
+      "id": "palmera-fenix",
+      "name": "palmera fénix",
+      "aka": [
+        "fénix enana",
+        "fenix",
+        "phoenix roebelenii"
+      ],
+      "scientific": "Phoenix roebelenii",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz brillante; sol directo solo de mañana",
+        "otono": "muy luminoso; algo de sol directo",
+        "invierno": "toda la luz posible; protegela de heladas",
+        "primavera": "luz brillante; sol de mañana"
+      },
+      "sunHours": {
+        "min": 2,
+        "max": 5
+      },
+      "water": {
+        "verano": 5,
+        "otono": 8,
+        "invierno": 14,
+        "primavera": 6
+      },
+      "outdoor": false
+    },
+    {
+      "id": "cactus-de-pascua",
+      "name": "cactus de pascua",
+      "aka": [
+        "rhipsalidopsis",
+        "hatiora"
+      ],
+      "scientific": "Hatiora gaertneri",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "luz indirecta brillante; nada de sol fuerte",
+        "otono": "luz brillante; las noches frescas la hacen florecer",
+        "invierno": "luz brillante, poco riego",
+        "primavera": "luz indirecta brillante mientras florece"
+      },
+      "sunHours": {
+        "min": 0,
+        "max": 1
+      },
+      "water": {
+        "verano": 6,
+        "otono": 10,
+        "invierno": 14,
+        "primavera": 6
+      },
+      "outdoor": false
+    },
+    {
+      "id": "graptopetalum",
+      "name": "graptopetalum",
+      "aka": [
+        "planta fantasma",
+        "graptopetalum paraguayense"
+      ],
+      "scientific": "Graptopetalum paraguayense",
+      "cats": "safe",
+      "catsNote": "no tóxica según ASPCA",
+      "light": {
+        "verano": "sol de mañana; protegela del sol fuerte de la tarde",
+        "otono": "pleno sol o la ventana más luminosa",
+        "invierno": "toda la luz posible, pegada a la ventana",
+        "primavera": "sol directo; aclimatala de a poco"
+      },
+      "sunHours": {
+        "min": 3,
+        "max": 6
+      },
+      "water": {
+        "verano": 10,
+        "otono": 15,
+        "invierno": 25,
+        "primavera": 12
+      },
+      "outdoor": false
+    },
+    {
+      "id": "agave",
+      "name": "agave",
+      "aka": [
+        "pita",
+        "maguey",
+        "agave americana"
+      ],
+      "scientific": "Agave americana",
+      "cats": "toxic",
+      "catsNote": "savia irritante: vómitos y dermatitis",
+      "light": {
+        "verano": "pleno sol todo el día",
+        "otono": "pleno sol, el lugar más soleado",
+        "invierno": "pleno sol; evitá que se encharque",
+        "primavera": "pleno sol, mínimo 6 horas"
+      },
+      "sunHours": {
+        "min": 6,
+        "max": 8
+      },
+      "water": {
+        "verano": 12,
+        "otono": 20,
+        "invierno": 30,
+        "primavera": 15
+      },
+      "outdoor": true
+    },
+    {
+      "id": "rhoeo",
+      "name": "rhoeo",
+      "aka": [
+        "barquito",
+        "tradescantia spathacea",
+        "moisés en la cuna"
+      ],
+      "scientific": "Tradescantia spathacea",
+      "cats": "toxic",
+      "catsNote": "irrita piel y boca",
+      "light": {
+        "verano": "media sombra o luz brillante sin sol fuerte",
+        "otono": "luz brillante; algo de sol suave",
+        "invierno": "toda la luz posible; no tolera heladas",
+        "primavera": "luz brillante; sol de mañana"
+      },
+      "sunHours": {
+        "min": 1,
+        "max": 3
+      },
+      "water": {
+        "verano": 5,
+        "otono": 8,
+        "invierno": 12,
+        "primavera": 6
+      },
+      "outdoor": true
+    }
+  ]
+}

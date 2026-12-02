@@ -1,0 +1,7 @@
+{
+  "name": "rem-video",
+  "version": "1.0.0",
+  "description": "Arma en el teléfono el mp4 de una story (video o foto + música + textos) con Media3 Transformer (IG-08, IG-21)",
+  "main": "index.ts",
+  "private": true
+}

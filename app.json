@@ -1,0 +1,183 @@
+{
+  "expo": {
+    "name": "rem",
+    "slug": "rem",
+    "scheme": "rem",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "backgroundColor": "#FBF7EC",
+    "ios": {
+      "bundleIdentifier": "app.rem.personal",
+      "buildNumber": "1",
+      "supportsTablet": false,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "CFBundleAllowMixedLocalizations": true,
+        "NSLocalNetworkUsageDescription": "rem se conecta a tu Kindle por Wi-Fi (servidor SSH de KOReader) para traer tus lecturas y mandarle libros."
+      }
+    },
+    "android": {
+      "package": "app.rem.personal",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "monochromeImage": "./assets/monochrome-icon.png",
+        "backgroundColor": "#FBF7EC"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.health.READ_MENSTRUATION",
+        "android.permission.health.READ_INTERMENSTRUAL_BLEEDING",
+        "android.permission.health.READ_CERVICAL_MUCUS",
+        "android.permission.health.READ_OVULATION_TEST",
+        "android.permission.health.READ_BASAL_BODY_TEMPERATURE",
+        "android.permission.health.READ_HEALTH_DATA_HISTORY",
+        "android.permission.health.WRITE_MENSTRUATION",
+        "android.permission.health.READ_SEXUAL_ACTIVITY",
+        "android.permission.health.WRITE_SEXUAL_ACTIVITY",
+        "android.permission.health.READ_SLEEP",
+        "android.permission.health.READ_STEPS",
+        "android.permission.health.READ_RESTING_HEART_RATE",
+        "android.permission.health.READ_SKIN_TEMPERATURE",
+        "android.permission.health.READ_HEALTH_DATA_IN_BACKGROUND",
+        "android.permission.USE_EXACT_ALARM"
+      ],
+      "blockedPermissions": [
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "node_modules/@expo-google-fonts/quicksand/500Medium/Quicksand_500Medium.ttf",
+            "node_modules/@expo-google-fonts/quicksand/600SemiBold/Quicksand_600SemiBold.ttf",
+            "node_modules/@expo-google-fonts/quicksand/700Bold/Quicksand_700Bold.ttf",
+            "node_modules/@expo-google-fonts/nunito/400Regular/Nunito_400Regular.ttf",
+            "node_modules/@expo-google-fonts/nunito/600SemiBold/Nunito_600SemiBold.ttf",
+            "node_modules/@expo-google-fonts/nunito/700Bold/Nunito_700Bold.ttf",
+            "node_modules/@expo-google-fonts/courier-prime/700Bold/CourierPrime_700Bold.ttf",
+            "node_modules/@expo-google-fonts/playfair-display/700Bold/PlayfairDisplay_700Bold.ttf",
+            "node_modules/@expo-google-fonts/abril-fatface/400Regular/AbrilFatface_400Regular.ttf",
+            "node_modules/@expo-google-fonts/bebas-neue/400Regular/BebasNeue_400Regular.ttf",
+            "node_modules/@expo-google-fonts/fredoka/600SemiBold/Fredoka_600SemiBold.ttf",
+            "node_modules/@expo-google-fonts/caveat/700Bold/Caveat_700Bold.ttf",
+            "node_modules/@expo-google-fonts/permanent-marker/400Regular/PermanentMarker_400Regular.ttf"
+          ]
+        }
+      ],
+      "expo-router",
+      [
+        "expo-secure-store",
+        {
+          "faceIDPermission": false
+        }
+      ],
+      "expo-web-browser",
+      "expo-sqlite",
+      "expo-video",
+      "react-native-health-connect",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 26,
+            "compileSdkVersion": 36,
+            "targetSdkVersion": 36,
+            "packagingOptions": {
+              "exclude": [
+                "META-INF/versions/9/OSGI-INF/MANIFEST.MF"
+              ]
+            }
+          }
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 180,
+          "resizeMode": "contain",
+          "backgroundColor": "#FBF7EC"
+        }
+      ],
+      "expo-asset",
+      [
+        "expo-share-intent",
+        {
+          "androidIntentFilters": [
+            "application/epub+zip",
+            "application/pdf",
+            "application/x-mobipocket-ebook",
+            "application/vnd.amazon.ebook",
+            "application/x-fictionbook+xml",
+            "application/octet-stream"
+          ],
+          "androidMultiIntentFilters": [
+            "application/epub+zip",
+            "application/pdf",
+            "application/x-mobipocket-ebook",
+            "application/vnd.amazon.ebook",
+            "application/x-fictionbook+xml",
+            "application/octet-stream"
+          ],
+          "iosActivationRules": {
+            "NSExtensionActivationSupportsFileWithMaxCount": 10
+          }
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "rem usa la cámara para sacar fotos para tus historias.",
+          "photosPermission": "rem usa tus fotos para subir historias.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "rem usa tu ubicación aproximada para saber la estación y el clima de tus plantas.",
+          "isAndroidBackgroundLocationEnabled": false,
+          "locationAlwaysAndWhenInUsePermission": "rem usa tu ubicación aproximada para saber la estación y el clima de tus plantas.",
+          "locationAlwaysPermission": "rem usa tu ubicación aproximada para saber la estación y el clima de tus plantas."
+        }
+      ],
+      "expo-background-task",
+      "./plugins/with-pay-app-queries",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/monochrome-icon.png",
+          "color": "#C97A8B"
+        }
+      ],
+      [
+        "@kingstinct/react-native-healthkit",
+        {
+          "NSHealthShareUsageDescription": "rem lee de Apple Salud tus reglas, flujo, moco cervical, tests de ovulación y temperatura (de Flo u otras apps) para predecir tu ciclo, y tu sueño, pasos, pulso en reposo y temperatura de muñeca para la sección cuerpo.",
+          "NSHealthUpdateUsageDescription": "rem guarda en Apple Salud las reglas que anotás, así otras apps (como Flo) las ven.",
+          "background": false
+        }
+      ],
+      "expo-localization"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "69b4301b-2386-4e81-a43e-1d47ac922b7a"
+      }
+    },
+    "locales": {
+      "es": "./src/i18n/native/es.json",
+      "en": "./src/i18n/native/en.json"
+    }
+  }
+}

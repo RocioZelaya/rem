@@ -1,0 +1,13 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "rem",
+    "NSLocalNetworkUsageDescription": "rem se conecta a tu Kindle por Wi-Fi (servidor SSH de KOReader) para traer tus lecturas y mandarle libros.",
+    "NSCameraUsageDescription": "rem usa la cámara para sacar fotos para tus historias.",
+    "NSPhotoLibraryUsageDescription": "rem usa tus fotos para subir historias.",
+    "NSLocationWhenInUseUsageDescription": "rem usa tu ubicación aproximada para saber la estación y el clima de tus plantas.",
+    "NSLocationAlwaysAndWhenInUseUsageDescription": "rem usa tu ubicación aproximada para saber la estación y el clima de tus plantas.",
+    "NSLocationAlwaysUsageDescription": "rem usa tu ubicación aproximada para saber la estación y el clima de tus plantas.",
+    "NSHealthShareUsageDescription": "rem lee de Apple Salud tus reglas, flujo, moco cervical, tests de ovulación y temperatura (de Flo u otras apps) para predecir tu ciclo, y tu sueño, pasos, pulso en reposo y temperatura de muñeca para la sección cuerpo.",
+    "NSHealthUpdateUsageDescription": "rem guarda en Apple Salud las reglas que anotás, así otras apps (como Flo) las ven."
+  }
+}

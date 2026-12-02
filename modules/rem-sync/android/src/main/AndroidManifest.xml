@@ -1,0 +1,26 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+  <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+  <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+  <application>
+    <!-- specialUse: dataSync tiene tope de 6 h por día y no puede arrancar al reiniciar (Android 15+) -->
+    <service
+      android:name="expo.modules.remsync.RemSyncService"
+      android:exported="false"
+      android:foregroundServiceType="specialUse">
+      <property
+        android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+        android:value="Revisa cada minuto los mensajes nuevos de Instagram para avisar al instante" />
+    </service>
+    <service android:name="expo.modules.remsync.RemSyncTaskService" android:exported="false" />
+    <receiver android:name="expo.modules.remsync.RemSyncTickReceiver" android:exported="false" />
+    <receiver android:name="expo.modules.remsync.RemSyncBootReceiver" android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+        <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+      </intent-filter>
+    </receiver>
+  </application>
+</manifest>

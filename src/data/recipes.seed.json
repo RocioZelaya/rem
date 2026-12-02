@@ -1,0 +1,731 @@
+{
+  "version": 1,
+  "phases": [
+    {
+      "key": "menstrual",
+      "name": "Fase menstrual",
+      "days": "días 1 a 5 aprox.",
+      "note": "Comidas calentitas y reconfortantes, con hierro (lentejas, espinaca, remolacha)."
+    },
+    {
+      "key": "folicular",
+      "name": "Fase folicular",
+      "days": "días 6 a 13 aprox.",
+      "note": "Platos frescos y livianos, con verdes y espárragos, mientras sube la energía."
+    },
+    {
+      "key": "ovular",
+      "name": "Fase ovulatoria",
+      "days": "días 14 a 16 aprox.",
+      "note": "Más crudos, frescos y con fibra: ensaladas, zucchini, garbanzos y hierbas."
+    },
+    {
+      "key": "lutea",
+      "name": "Fase lútea",
+      "days": "días 17 a 28 aprox.",
+      "note": "Más saciantes, con carbohidratos complejos (boniato, garbanzos, avena) y semillas."
+    }
+  ],
+  "recipes": [
+    {
+      "phase": "menstrual",
+      "category": "Desayunos",
+      "title": "Yogurt griego, maple y chía",
+      "ingredients": [
+        "yogurt griego",
+        "maple",
+        "chía"
+      ]
+    },
+    {
+      "phase": "menstrual",
+      "category": "Desayunos",
+      "title": "Avena cocida, canela, banana y nueces",
+      "ingredients": [
+        "avena cocida",
+        "canela",
+        "banana",
+        "nueces"
+      ]
+    },
+    {
+      "phase": "menstrual",
+      "category": "Desayunos",
+      "title": "Tostada integral, ricotta, higos y miel",
+      "ingredients": [
+        "tostada integral",
+        "ricotta",
+        "higos",
+        "miel"
+      ]
+    },
+    {
+      "phase": "menstrual",
+      "category": "Sopas y cremas",
+      "title": "Zanahoria, hinojo y calabaza",
+      "ingredients": [
+        "zanahoria",
+        "hinojo",
+        "calabaza"
+      ]
+    },
+    {
+      "phase": "menstrual",
+      "category": "Sopas y cremas",
+      "title": "Calabaza, jengibre y zanahoria",
+      "ingredients": [
+        "calabaza",
+        "jengibre",
+        "zanahoria"
+      ]
+    },
+    {
+      "phase": "menstrual",
+      "category": "Sopas y cremas",
+      "title": "Remolacha, manzana y jengibre",
+      "ingredients": [
+        "remolacha",
+        "manzana",
+        "jengibre"
+      ]
+    },
+    {
+      "phase": "menstrual",
+      "category": "Sopas y cremas",
+      "title": "Tomate asado, ajo y albahaca",
+      "ingredients": [
+        "tomate asado",
+        "ajo",
+        "albahaca"
+      ]
+    },
+    {
+      "phase": "menstrual",
+      "category": "Al horno / sartén",
+      "title": "Berenjena, ajo, tomates cherry y lentejas",
+      "ingredients": [
+        "berenjena",
+        "ajo",
+        "tomates cherry",
+        "lentejas"
+      ]
+    },
+    {
+      "phase": "menstrual",
+      "category": "Al horno / sartén",
+      "title": "Brócoli, zanahoria, ajo y lentejas",
+      "ingredients": [
+        "brócoli",
+        "zanahoria",
+        "ajo",
+        "lentejas"
+      ]
+    },
+    {
+      "phase": "menstrual",
+      "category": "Al horno / sartén",
+      "title": "Calabaza, espinaca, ajo y queso feta",
+      "ingredients": [
+        "calabaza",
+        "espinaca",
+        "ajo",
+        "queso feta"
+      ]
+    },
+    {
+      "phase": "menstrual",
+      "category": "Tartas",
+      "title": "Espinaca, ricotta y nuez moscada",
+      "ingredients": [
+        "espinaca",
+        "ricotta",
+        "nuez moscada"
+      ]
+    },
+    {
+      "phase": "menstrual",
+      "category": "Tartas",
+      "title": "Calabaza, queso de cabra y nueces",
+      "ingredients": [
+        "calabaza",
+        "queso de cabra",
+        "nueces"
+      ]
+    },
+    {
+      "phase": "menstrual",
+      "category": "Wraps",
+      "title": "Lentejas, remolacha, rúcula y queso",
+      "ingredients": [
+        "lentejas",
+        "remolacha",
+        "rúcula",
+        "queso"
+      ]
+    },
+    {
+      "phase": "menstrual",
+      "category": "Ensaladas",
+      "title": "Remolacha, queso y nueces",
+      "ingredients": [
+        "remolacha",
+        "queso",
+        "nueces"
+      ]
+    },
+    {
+      "phase": "menstrual",
+      "category": "Ensaladas",
+      "title": "Lentejas, zanahoria, rúcula y limón",
+      "ingredients": [
+        "lentejas",
+        "zanahoria",
+        "rúcula",
+        "limón"
+      ]
+    },
+    {
+      "phase": "folicular",
+      "category": "Desayunos",
+      "title": "Tostada, palta, huevo y semillas",
+      "ingredients": [
+        "tostada",
+        "palta",
+        "huevo",
+        "semillas"
+      ]
+    },
+    {
+      "phase": "folicular",
+      "category": "Desayunos",
+      "title": "Yogurt griego, frutillas, almendras y chía",
+      "ingredients": [
+        "yogurt griego",
+        "frutillas",
+        "almendras",
+        "chía"
+      ]
+    },
+    {
+      "phase": "folicular",
+      "category": "Desayunos",
+      "title": "Huevos revueltos y espárragos",
+      "ingredients": [
+        "huevos revueltos",
+        "espárragos"
+      ]
+    },
+    {
+      "phase": "folicular",
+      "category": "Sopas y cremas",
+      "title": "Espárragos, arvejas y menta",
+      "ingredients": [
+        "espárragos",
+        "arvejas",
+        "menta"
+      ]
+    },
+    {
+      "phase": "folicular",
+      "category": "Sopas y cremas",
+      "title": "Brócoli, espinaca y papa",
+      "ingredients": [
+        "brócoli",
+        "espinaca",
+        "papa"
+      ]
+    },
+    {
+      "phase": "folicular",
+      "category": "Sopas y cremas",
+      "title": "Espárragos, papa y apio",
+      "ingredients": [
+        "espárragos",
+        "papa",
+        "apio"
+      ]
+    },
+    {
+      "phase": "folicular",
+      "category": "Al horno / sartén",
+      "title": "Espárragos, ajo, limón y parmesano",
+      "ingredients": [
+        "espárragos",
+        "ajo",
+        "limón",
+        "parmesano"
+      ]
+    },
+    {
+      "phase": "folicular",
+      "category": "Al horno / sartén",
+      "title": "Espárragos, tomates cherry, ajo y queso feta",
+      "ingredients": [
+        "espárragos",
+        "tomates cherry",
+        "ajo",
+        "queso feta"
+      ]
+    },
+    {
+      "phase": "folicular",
+      "category": "Al horno / sartén",
+      "title": "Espárragos, champiñones, ajo y perejil",
+      "ingredients": [
+        "espárragos",
+        "champiñones",
+        "ajo",
+        "perejil"
+      ]
+    },
+    {
+      "phase": "folicular",
+      "category": "Al horno / sartén",
+      "title": "Espárragos, zucchini y huevo poché",
+      "ingredients": [
+        "espárragos",
+        "zucchini",
+        "huevo poché"
+      ]
+    },
+    {
+      "phase": "folicular",
+      "category": "Al horno / sartén",
+      "title": "Champiñones, espinaca, ajo, perejil y huevo",
+      "ingredients": [
+        "champiñones",
+        "espinaca",
+        "ajo",
+        "perejil",
+        "huevo"
+      ]
+    },
+    {
+      "phase": "folicular",
+      "category": "Tartas",
+      "title": "Espárragos, ricotta, limón y nuez moscada",
+      "ingredients": [
+        "espárragos",
+        "ricotta",
+        "limón",
+        "nuez moscada"
+      ]
+    },
+    {
+      "phase": "folicular",
+      "category": "Tartas",
+      "title": "Espárragos, champiñones y queso de cabra",
+      "ingredients": [
+        "espárragos",
+        "champiñones",
+        "queso de cabra"
+      ]
+    },
+    {
+      "phase": "folicular",
+      "category": "Tartas",
+      "title": "Champiñones, espinaca y queso",
+      "ingredients": [
+        "champiñones",
+        "espinaca",
+        "queso"
+      ]
+    },
+    {
+      "phase": "folicular",
+      "category": "Wraps",
+      "title": "Espárragos, huevo revuelto, queso crema y rúcula",
+      "ingredients": [
+        "espárragos",
+        "huevo revuelto",
+        "queso crema",
+        "rúcula"
+      ]
+    },
+    {
+      "phase": "folicular",
+      "category": "Wraps",
+      "title": "Champiñones, espinaca, queso y ajo",
+      "ingredients": [
+        "champiñones",
+        "espinaca",
+        "queso",
+        "ajo"
+      ]
+    },
+    {
+      "phase": "folicular",
+      "category": "Wraps",
+      "title": "Palta, tomate, huevo y semillas",
+      "ingredients": [
+        "palta",
+        "tomate",
+        "huevo",
+        "semillas"
+      ]
+    },
+    {
+      "phase": "folicular",
+      "category": "Ensaladas",
+      "title": "Espárragos, rúcula, parmesano y nueces",
+      "ingredients": [
+        "espárragos",
+        "rúcula",
+        "parmesano",
+        "nueces"
+      ]
+    },
+    {
+      "phase": "folicular",
+      "category": "Ensaladas",
+      "title": "Espárragos, huevo, tomates cherry y semillas",
+      "ingredients": [
+        "espárragos",
+        "huevo",
+        "tomates cherry",
+        "semillas"
+      ]
+    },
+    {
+      "phase": "folicular",
+      "category": "Ensaladas",
+      "title": "Espinaca baby, frutillas, queso de cabra y almendras",
+      "ingredients": [
+        "espinaca baby",
+        "frutillas",
+        "queso de cabra",
+        "almendras"
+      ]
+    },
+    {
+      "phase": "ovular",
+      "category": "Desayunos",
+      "title": "Yogurt griego, kiwi, granola y chía",
+      "ingredients": [
+        "yogurt griego",
+        "kiwi",
+        "granola",
+        "chía"
+      ]
+    },
+    {
+      "phase": "ovular",
+      "category": "Desayunos",
+      "title": "Ensalada de frutas, yogurt y semillas de girasol",
+      "ingredients": [
+        "ensalada de frutas",
+        "yogurt",
+        "semillas de girasol"
+      ]
+    },
+    {
+      "phase": "ovular",
+      "category": "Desayunos",
+      "title": "Tostada, queso crema, pepino y semillas",
+      "ingredients": [
+        "tostada",
+        "queso crema",
+        "pepino",
+        "semillas"
+      ]
+    },
+    {
+      "phase": "ovular",
+      "category": "Sopas y cremas",
+      "title": "Zucchini, albahaca y queso cremoso",
+      "ingredients": [
+        "zucchini",
+        "albahaca",
+        "queso cremoso"
+      ]
+    },
+    {
+      "phase": "ovular",
+      "category": "Al horno / sartén",
+      "title": "Zucchini, champiñones, ajo y garbanzos",
+      "ingredients": [
+        "zucchini",
+        "champiñones",
+        "ajo",
+        "garbanzos"
+      ]
+    },
+    {
+      "phase": "ovular",
+      "category": "Al horno / sartén",
+      "title": "Zucchini, choclo, tomates cherry y queso cremoso",
+      "ingredients": [
+        "zucchini",
+        "choclo",
+        "tomates cherry",
+        "queso cremoso"
+      ]
+    },
+    {
+      "phase": "ovular",
+      "category": "Al horno / sartén",
+      "title": "Berenjena, morrón rojo, tomates cherry y garbanzos",
+      "ingredients": [
+        "berenjena",
+        "morrón rojo",
+        "tomates cherry",
+        "garbanzos"
+      ]
+    },
+    {
+      "phase": "ovular",
+      "category": "Tartas",
+      "title": "Zucchini, ricotta y nuez moscada",
+      "ingredients": [
+        "zucchini",
+        "ricotta",
+        "nuez moscada"
+      ]
+    },
+    {
+      "phase": "ovular",
+      "category": "Tartas",
+      "title": "Tomate, albahaca, mozzarella y aceitunas",
+      "ingredients": [
+        "tomate",
+        "albahaca",
+        "mozzarella",
+        "aceitunas"
+      ]
+    },
+    {
+      "phase": "ovular",
+      "category": "Wraps",
+      "title": "Zucchini grillado, hummus, tomate y espinaca",
+      "ingredients": [
+        "zucchini grillado",
+        "hummus",
+        "tomate",
+        "espinaca"
+      ]
+    },
+    {
+      "phase": "ovular",
+      "category": "Wraps",
+      "title": "Berenjena, tomates cherry, feta y menta",
+      "ingredients": [
+        "berenjena",
+        "tomates cherry",
+        "feta",
+        "menta"
+      ]
+    },
+    {
+      "phase": "ovular",
+      "category": "Wraps",
+      "title": "Garbanzos, zanahoria rallada, yogur y pepino",
+      "ingredients": [
+        "garbanzos",
+        "zanahoria rallada",
+        "yogur",
+        "pepino"
+      ]
+    },
+    {
+      "phase": "ovular",
+      "category": "Ensaladas",
+      "title": "Rúcula, tomates cherry, parmesano y nueces",
+      "ingredients": [
+        "rúcula",
+        "tomates cherry",
+        "parmesano",
+        "nueces"
+      ]
+    },
+    {
+      "phase": "ovular",
+      "category": "Ensaladas",
+      "title": "Zucchini crudo en láminas, menta, limón y feta",
+      "ingredients": [
+        "zucchini crudo en láminas",
+        "menta",
+        "limón",
+        "feta"
+      ]
+    },
+    {
+      "phase": "ovular",
+      "category": "Ensaladas",
+      "title": "Garbanzos, pepino, tomate, menta y yogur",
+      "ingredients": [
+        "garbanzos",
+        "pepino",
+        "tomate",
+        "menta",
+        "yogur"
+      ]
+    },
+    {
+      "phase": "ovular",
+      "category": "Ensaladas",
+      "title": "Palta, tomate, choclo y semillas",
+      "ingredients": [
+        "palta",
+        "tomate",
+        "choclo",
+        "semillas"
+      ]
+    },
+    {
+      "phase": "ovular",
+      "category": "Ensaladas",
+      "title": "Espárragos, palta, limón y almendras",
+      "ingredients": [
+        "espárragos",
+        "palta",
+        "limón",
+        "almendras"
+      ]
+    },
+    {
+      "phase": "lutea",
+      "category": "Desayunos",
+      "title": "Avena overnight, cacao, banana y nueces",
+      "ingredients": [
+        "avena overnight",
+        "cacao",
+        "banana",
+        "nueces"
+      ]
+    },
+    {
+      "phase": "lutea",
+      "category": "Desayunos",
+      "title": "Tostada integral, manteca de maní, banana y chía",
+      "ingredients": [
+        "tostada integral",
+        "manteca de maní",
+        "banana",
+        "chía"
+      ]
+    },
+    {
+      "phase": "lutea",
+      "category": "Desayunos",
+      "title": "Yogurt griego, granola y maple",
+      "ingredients": [
+        "yogurt griego",
+        "granola",
+        "maple"
+      ]
+    },
+    {
+      "phase": "lutea",
+      "category": "Sopas y cremas",
+      "title": "Coliflor, ajo y nuez moscada",
+      "ingredients": [
+        "coliflor",
+        "ajo",
+        "nuez moscada"
+      ]
+    },
+    {
+      "phase": "lutea",
+      "category": "Al horno / sartén",
+      "title": "Boniato, coliflor y garbanzos",
+      "ingredients": [
+        "boniato",
+        "coliflor",
+        "garbanzos"
+      ]
+    },
+    {
+      "phase": "lutea",
+      "category": "Al horno / sartén",
+      "title": "Boniato, brócoli y semillas de sésamo",
+      "ingredients": [
+        "boniato",
+        "brócoli",
+        "semillas de sésamo"
+      ]
+    },
+    {
+      "phase": "lutea",
+      "category": "Al horno / sartén",
+      "title": "Coliflor, zanahoria, comino y pimentón",
+      "ingredients": [
+        "coliflor",
+        "zanahoria",
+        "comino",
+        "pimentón"
+      ]
+    },
+    {
+      "phase": "lutea",
+      "category": "Al horno / sartén",
+      "title": "Espárragos, boniato y sésamo",
+      "ingredients": [
+        "espárragos",
+        "boniato",
+        "sésamo"
+      ]
+    },
+    {
+      "phase": "lutea",
+      "category": "Tartas",
+      "title": "Brócoli, queso cremoso y mozzarella",
+      "ingredients": [
+        "brócoli",
+        "queso cremoso",
+        "mozzarella"
+      ]
+    },
+    {
+      "phase": "lutea",
+      "category": "Tartas",
+      "title": "Zanahoria, choclo y queso",
+      "ingredients": [
+        "zanahoria",
+        "choclo",
+        "queso"
+      ]
+    },
+    {
+      "phase": "lutea",
+      "category": "Tartas",
+      "title": "Espárragos, queso cremoso y mozzarella",
+      "ingredients": [
+        "espárragos",
+        "queso cremoso",
+        "mozzarella"
+      ]
+    },
+    {
+      "phase": "lutea",
+      "category": "Wraps",
+      "title": "Zanahoria, queso crema, berenjena y huevo revuelto",
+      "ingredients": [
+        "zanahoria",
+        "queso crema",
+        "berenjena",
+        "huevo revuelto"
+      ]
+    },
+    {
+      "phase": "lutea",
+      "category": "Ensaladas",
+      "title": "Pera, queso y nueces",
+      "ingredients": [
+        "pera",
+        "queso",
+        "nueces"
+      ]
+    },
+    {
+      "phase": "lutea",
+      "category": "Ensaladas",
+      "title": "Zanahoria rallada, manzana, pasas de uva y limón",
+      "ingredients": [
+        "zanahoria rallada",
+        "manzana",
+        "pasas de uva",
+        "limón"
+      ]
+    }
+  ]
+}

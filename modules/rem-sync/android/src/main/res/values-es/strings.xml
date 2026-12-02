@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="rem_sync_channel">rem en segundo plano</string>
+  <string name="rem_sync_channel_desc">El aviso fijo mientras rem revisa tus mensajes de Instagram</string>
+  <string name="rem_sync_title">rem revisa tus mensajes</string>
+  <string name="rem_sync_text">Te avisa al toque cuando te escriben por Instagram</string>
+</resources>

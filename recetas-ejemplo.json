@@ -1,0 +1,29 @@
+{
+  "recipes": [
+    {
+      "phase": "menstrual",
+      "category": "Sopas y cremas",
+      "title": "Crema de calabaza con jengibre",
+      "ingredients": ["calabaza", "cebolla", "jengibre", "caldo de verduras", "semillas de calabaza"],
+      "note": "Calentita y con hierro de las semillas."
+    },
+    {
+      "phase": "folicular",
+      "category": "Ensaladas",
+      "title": "Ensalada de quinoa, palta y espárragos",
+      "ingredients": ["quinoa", "palta", "espárragos", "limón", "semillas de lino"]
+    },
+    {
+      "phase": "ovular",
+      "category": "Wraps",
+      "title": "Wrap de hummus y vegetales asados",
+      "ingredients": ["tortilla", "hummus", "morrón", "zucchini", "rúcula"]
+    },
+    {
+      "phase": "lutea",
+      "category": "Al horno / sartén",
+      "title": "Boniato al horno con garbanzos",
+      "ingredients": ["boniato", "garbanzos", "pimentón", "yogur", "semillas de girasol"]
+    }
+  ]
+}

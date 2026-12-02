@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- GEN-02: aviso fijo del servicio de SYN-03 en inglés (por defecto); values-es tiene el castellano -->
+<resources>
+  <string name="rem_sync_channel">rem in the background</string>
+  <string name="rem_sync_channel_desc">The pinned notice while rem checks your Instagram messages</string>
+  <string name="rem_sync_title">rem is checking your messages</string>
+  <string name="rem_sync_text">Lets you know right away when someone writes on Instagram</string>
+</resources>

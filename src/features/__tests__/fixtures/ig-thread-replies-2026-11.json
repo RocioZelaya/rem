@@ -1,0 +1,224 @@
+{
+  "_comment": "IGDThreadDetailQuery con respuestas (IG-22). Misma forma que una respuesta real de instagram.com (nov 2026), con datos inventados.",
+  "data": {
+    "get_slide_thread_nullable": {
+      "as_ig_direct_thread": {
+        "id": "340000000000001",
+        "thread_key": "340000000000001",
+        "thread_title": null,
+        "is_group": false,
+        "input_mode": 0,
+        "users": [{ "id": "5001", "username": "ana.p", "full_name": "Ana Pérez", "interop_messaging_user_fbid": "100" }],
+        "viewer": { "id": "5000", "username": "yo", "interop_messaging_user_fbid": "900" },
+        "slide_messages": {
+          "edges": [
+            {
+              "node": {
+                "id": "mid.$fake9",
+                "message_id": "mid.$fake9",
+                "timestamp_ms": "1763830000900",
+                "sender_fbid": "900",
+                "sender": { "name": "Yo", "user_dict": { "username": "yo" } },
+                "content_type": "TEXT",
+                "text_body": "jajaja sí",
+                "content": { "__typename": "SlideMessageText", "__isSlideMessageContent": "SlideMessageText", "text_body": "jajaja sí" },
+                "reactions": [],
+                "replied_to_message_id": "mid.$fake8",
+                "replied_to_message": {
+                  "message_id": "mid.$fake8",
+                  "id": "mid.$fake8",
+                  "sender": { "name": "Ana Pérez", "id": "100" },
+                  "sender_fbid": "100",
+                  "is_reported": false,
+                  "is_tombstone_revealable": null,
+                  "tombstone_reason": null,
+                  "is_ai_generated": false,
+                  "thread_fbid": "340000000000001",
+                  "timestamp_ms": "1763830000800",
+                  "text_body": "",
+                  "content_type": "RAVEN_IMAGE",
+                  "content": {
+                    "__typename": "SlideMessageRavenMediaContent",
+                    "__isSlideMessageContent": "SlideMessageRavenMediaContent",
+                    "__isSlideMessageRavenContent": "SlideMessageRavenMediaContent",
+                    "view_mode": 1,
+                    "attachment": null
+                  },
+                  "mentions": [],
+                  "igd_is_forwarded": false
+                }
+              }
+            },
+            {
+              "node": {
+                "id": "mid.$fake7",
+                "message_id": "mid.$fake7",
+                "timestamp_ms": "1763830000700",
+                "sender_fbid": "100",
+                "sender": { "name": "Ana Pérez", "user_dict": { "username": "ana.p" } },
+                "content_type": "TEXT",
+                "text_body": "obvio, el sábado",
+                "content": { "__typename": "SlideMessageText", "__isSlideMessageContent": "SlideMessageText", "text_body": "obvio, el sábado" },
+                "reactions": [],
+                "replied_to_message_id": "mid.$fake6",
+                "replied_to_message": {
+                  "message_id": "mid.$fake6",
+                  "id": "mid.$fake6",
+                  "sender": { "name": "Yo", "id": "900" },
+                  "sender_fbid": "900",
+                  "is_reported": false,
+                  "is_tombstone_revealable": null,
+                  "tombstone_reason": null,
+                  "is_ai_generated": false,
+                  "thread_fbid": "340000000000001",
+                  "timestamp_ms": "1763830000600",
+                  "text_body": "¿vamos a ver la peli nueva?\nla de los gatitos",
+                  "content_type": "TEXT",
+                  "content": { "__typename": "SlideMessageText", "__isSlideMessageContent": "SlideMessageText", "text_body": "¿vamos a ver la peli nueva?\nla de los gatitos" },
+                  "mentions": [],
+                  "igd_is_forwarded": false
+                }
+              }
+            },
+            {
+              "node": {
+                "id": "mid.$fake6",
+                "message_id": "mid.$fake6",
+                "timestamp_ms": "1763830000600",
+                "sender_fbid": "900",
+                "sender": { "name": "Yo", "user_dict": { "username": "yo" } },
+                "content_type": "TEXT",
+                "text_body": "¿vamos a ver la peli nueva?\nla de los gatitos",
+                "content": { "__typename": "SlideMessageText", "__isSlideMessageContent": "SlideMessageText", "text_body": "¿vamos a ver la peli nueva?\nla de los gatitos" },
+                "reactions": [],
+                "replied_to_message_id": null,
+                "replied_to_message": null
+              }
+            },
+            {
+              "node": {
+                "id": "mid.$fake5",
+                "message_id": "mid.$fake5",
+                "timestamp_ms": "1763830000500",
+                "sender_fbid": "100",
+                "sender": { "name": "Ana Pérez", "user_dict": { "username": "ana.p" } },
+                "content_type": "TEXT",
+                "text_body": "graciasss",
+                "content": { "__typename": "SlideMessageText", "__isSlideMessageContent": "SlideMessageText", "text_body": "graciasss" },
+                "reactions": [],
+                "replied_to_message_id": "mid.$fake4",
+                "replied_to_message": {
+                  "message_id": "mid.$fake4",
+                  "id": "mid.$fake4",
+                  "sender": { "name": "Yo", "id": "900" },
+                  "sender_fbid": "900",
+                  "is_reported": false,
+                  "is_tombstone_revealable": null,
+                  "tombstone_reason": null,
+                  "is_ai_generated": false,
+                  "thread_fbid": "340000000000001",
+                  "timestamp_ms": "1763830000400",
+                  "text_body": "QUE LINDA",
+                  "content_type": "MONTAGE_SHARE_XMA",
+                  "content": {
+                    "__typename": "SlideMessageXMAContent",
+                    "__isSlideMessageContent": "SlideMessageXMAContent",
+                    "xma_text_body": "QUE LINDA",
+                    "xma": { "__typename": "SlideMessageStoryReplyXMA", "caption_body_text": "" }
+                  },
+                  "mentions": [],
+                  "igd_is_forwarded": false
+                }
+              }
+            },
+            {
+              "node": {
+                "id": "mid.$fake3",
+                "message_id": "mid.$fake3",
+                "timestamp_ms": "1763830000300",
+                "sender_fbid": "100",
+                "sender": { "name": "Ana Pérez", "user_dict": { "username": "ana.p" } },
+                "content_type": "TEXT",
+                "text_body": "este sos vos",
+                "content": { "__typename": "SlideMessageText", "__isSlideMessageContent": "SlideMessageText", "text_body": "este sos vos" },
+                "reactions": [],
+                "replied_to_message_id": "mid.$fake2",
+                "replied_to_message": {
+                  "message_id": "mid.$fake2",
+                  "id": "mid.$fake2",
+                  "sender": { "name": "Ana Pérez", "id": "100" },
+                  "sender_fbid": "100",
+                  "is_reported": false,
+                  "is_tombstone_revealable": null,
+                  "tombstone_reason": null,
+                  "is_ai_generated": false,
+                  "thread_fbid": "340000000000001",
+                  "timestamp_ms": "1763830000200",
+                  "text_body": "",
+                  "content_type": "MESSAGE_INLINE_SHARE",
+                  "content": {
+                    "__typename": "SlideMessageXMAContent",
+                    "__isSlideMessageContent": "SlideMessageXMAContent",
+                    "xma_text_body": "",
+                    "xma": {
+                      "__typename": "SlideMessagePortraitXMA",
+                      "preview_image": {
+                        "url": "https://cdn.example/reel.jpg",
+                        "fallback_url": "https://cdn.example/reel.jpg",
+                        "width": 720,
+                        "height": 1280,
+                        "preview_image_decoration_type": "REEL"
+                      },
+                      "header_icon": { "url": "https://cdn.example/icon.jpg" },
+                      "header_subtitle_text": null,
+                      "header_title_text": "creadora",
+                      "verified_type": "NOT_VERIFIED",
+                      "target_id": "3700000000000000001",
+                      "target_url": "https://www.instagram.com/reel/FAKEcode123/",
+                      "favicon": null,
+                      "is_quoted": null
+                    }
+                  },
+                  "mentions": [],
+                  "igd_is_forwarded": false
+                }
+              }
+            },
+            {
+              "node": {
+                "id": "mid.$fake1",
+                "message_id": "mid.$fake1",
+                "timestamp_ms": "1763830000100",
+                "sender_fbid": "900",
+                "sender": { "name": "Yo", "user_dict": { "username": "yo" } },
+                "content_type": "TEXT",
+                "text_body": "ok",
+                "content": { "__typename": "SlideMessageText", "__isSlideMessageContent": "SlideMessageText", "text_body": "ok" },
+                "reactions": [],
+                "replied_to_message_id": "mid.$fake0",
+                "replied_to_message": {
+                  "message_id": "mid.$fake0",
+                  "id": "mid.$fake0",
+                  "sender": { "name": "Yo", "id": "900" },
+                  "sender_fbid": "900",
+                  "is_reported": false,
+                  "is_tombstone_revealable": null,
+                  "tombstone_reason": null,
+                  "is_ai_generated": false,
+                  "thread_fbid": "340000000000001",
+                  "timestamp_ms": "1763820000000",
+                  "text_body": "acordate de traer el cargador",
+                  "content_type": "TEXT",
+                  "content": { "__typename": "SlideMessageText", "__isSlideMessageContent": "SlideMessageText", "text_body": "acordate de traer el cargador" },
+                  "mentions": [],
+                  "igd_is_forwarded": false
+                }
+              }
+            }
+          ],
+          "page_info": { "end_cursor": null, "has_next_page": false }
+        }
+      }
+    }
+  }
+}

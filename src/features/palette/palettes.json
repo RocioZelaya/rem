@@ -1,0 +1,715 @@
+{
+  "seasons": {
+    "spring": ["#FF8A65", "#FFD24D"],
+    "summer": ["#B9A6D6", "#E8A9BB"],
+    "autumn": ["#C0583A", "#7A7B2B"],
+    "winter": ["#C71585", "#0F52BA"]
+  },
+  "palettes": [
+    {
+      "id": "lightSpring",
+      "season": "spring",
+      "traits": { "temp": "neutralWarm", "chroma": "clear", "contrast": "low" },
+      "neutrals": [
+        { "hex": "#FFF8E1", "es": "marfil", "en": "ivory" },
+        { "hex": "#E8D3B5", "es": "beige tibio", "en": "warm beige" },
+        { "hex": "#D8B98A", "es": "camel claro", "en": "light camel" },
+        { "hex": "#C9C0B2", "es": "gris tibio", "en": "warm light gray" },
+        { "hex": "#5B6F95", "es": "azul marino suave", "en": "light navy" }
+      ],
+      "colors": [
+        { "hex": "#FFB38A", "es": "durazno", "en": "peach" },
+        { "hex": "#F88379", "es": "coral claro", "en": "light coral" },
+        { "hex": "#F7A1B5", "es": "rosa tibio", "en": "warm pink" },
+        { "hex": "#F9E27D", "es": "amarillo manteca", "en": "buttercup" },
+        { "hex": "#A8D88A", "es": "verde manzana", "en": "apple green" },
+        { "hex": "#6FD1C6", "es": "aguamarina", "en": "aqua" },
+        { "hex": "#8EC9EB", "es": "celeste", "en": "light blue" },
+        { "hex": "#C3B1E1", "es": "lavanda", "en": "lavender" }
+      ],
+      "lips": [
+        { "hex": "#E3A08B", "es": "nude durazno", "en": "peach nude" },
+        { "hex": "#F49A8A", "es": "durazno rosado", "en": "peachy pink" },
+        { "hex": "#F2766B", "es": "coral", "en": "coral" }
+      ],
+      "blush": [
+        { "hex": "#F7A48B", "es": "durazno", "en": "peach" },
+        { "hex": "#F59A9A", "es": "rosa coral", "en": "coral pink" }
+      ],
+      "eyes": [
+        { "hex": "#E9C79E", "es": "champagne", "en": "champagne" },
+        { "hex": "#B98A62", "es": "marrón dorado", "en": "golden brown" },
+        { "hex": "#8FB88C", "es": "verde suave", "en": "soft green" }
+      ],
+      "hair": [
+        { "hex": "#E2C17E", "es": "rubio dorado", "en": "golden blonde" },
+        { "hex": "#C9974F", "es": "rubio miel", "en": "honey blonde" },
+        { "hex": "#A57846", "es": "castaño claro dorado", "en": "light golden brown" }
+      ],
+      "metals": [
+        { "hex": "#E6C66B", "es": "oro claro", "en": "light gold" },
+        { "hex": "#E0A995", "es": "oro rosa", "en": "rose gold" }
+      ],
+      "avoid": [
+        { "hex": "#1A1A1A", "es": "negro", "en": "black", "why": "dark", "instead": "#5B6F95" },
+        { "hex": "#3B3B3B", "es": "gris carbón", "en": "charcoal", "why": "dark", "instead": "#C9C0B2" },
+        { "hex": "#6D1A2F", "es": "borgoña", "en": "burgundy", "why": "dark", "instead": "#F88379" },
+        { "hex": "#4A2C1D", "es": "chocolate amargo", "en": "dark chocolate", "why": "dark", "instead": "#D8B98A" }
+      ],
+      "combos": [
+        { "base": "#5B6F95", "color": "#F88379", "accent": "#FFF8E1", "es": "marino + coral + marfil", "en": "navy + coral + ivory" },
+        { "base": "#D8B98A", "color": "#6FD1C6", "accent": "#FFB38A", "es": "camel + aguamarina + durazno", "en": "camel + aqua + peach" },
+        { "base": "#FFF8E1", "color": "#8EC9EB", "accent": "#F9E27D", "es": "marfil + celeste + manteca", "en": "ivory + light blue + buttercup" },
+        { "base": "#E8D3B5", "color": "#A8D88A", "accent": "#F7A1B5", "es": "beige + verde manzana + rosa", "en": "beige + apple green + pink" },
+        { "base": "#C9C0B2", "color": "#C3B1E1", "accent": "#E6C66B", "es": "gris tibio + lavanda + oro", "en": "warm gray + lavender + gold" }
+      ]
+    },
+    {
+      "id": "warmSpring",
+      "season": "spring",
+      "traits": { "temp": "warm", "chroma": "clear", "contrast": "medium" },
+      "neutrals": [
+        { "hex": "#FFF1D0", "es": "crema", "en": "cream" },
+        { "hex": "#BBA57A", "es": "caqui tibio", "en": "warm khaki" },
+        { "hex": "#C19A6B", "es": "camel", "en": "camel" },
+        { "hex": "#8B5A2B", "es": "marrón dorado", "en": "golden brown" },
+        { "hex": "#34497A", "es": "azul marino tibio", "en": "warm navy" }
+      ],
+      "colors": [
+        { "hex": "#FFB07C", "es": "durazno", "en": "peach" },
+        { "hex": "#FF7F50", "es": "coral", "en": "coral" },
+        { "hex": "#E5432E", "es": "rojo tomate", "en": "tomato red" },
+        { "hex": "#FF9933", "es": "mandarina", "en": "tangerine" },
+        { "hex": "#FFC512", "es": "girasol", "en": "sunflower" },
+        { "hex": "#7CB342", "es": "verde pasto", "en": "grass green" },
+        { "hex": "#30C5BE", "es": "turquesa", "en": "turquoise" },
+        { "hex": "#4FA3DB", "es": "azul cielo tibio", "en": "warm sky blue" }
+      ],
+      "lips": [
+        { "hex": "#C98163", "es": "nude caramelo", "en": "caramel nude" },
+        { "hex": "#F08C6B", "es": "durazno", "en": "peach" },
+        { "hex": "#E5533D", "es": "rojo coral", "en": "coral red" }
+      ],
+      "blush": [
+        { "hex": "#F3906F", "es": "durazno", "en": "peach" },
+        { "hex": "#F0715A", "es": "coral", "en": "coral" }
+      ],
+      "eyes": [
+        { "hex": "#C68E4F", "es": "bronce", "en": "bronze" },
+        { "hex": "#8C5A32", "es": "marrón cálido", "en": "warm brown" },
+        { "hex": "#6FA05A", "es": "verde hoja", "en": "leaf green" }
+      ],
+      "hair": [
+        { "hex": "#D9915A", "es": "rubio frutilla", "en": "strawberry blonde" },
+        { "hex": "#B5652E", "es": "cobrizo dorado", "en": "golden copper" },
+        { "hex": "#8A5A2E", "es": "castaño dorado", "en": "golden brown" }
+      ],
+      "metals": [
+        { "hex": "#D4AF37", "es": "dorado", "en": "gold" },
+        { "hex": "#B87333", "es": "cobre", "en": "copper" }
+      ],
+      "avoid": [
+        { "hex": "#1A1A1A", "es": "negro", "en": "black", "why": "dark", "instead": "#34497A" },
+        { "hex": "#8A8D93", "es": "gris frío", "en": "cool gray", "why": "cool", "instead": "#BBA57A" },
+        { "hex": "#C2185B", "es": "fucsia frío", "en": "cool magenta", "why": "cool", "instead": "#FF7F50" },
+        { "hex": "#D6ECF5", "es": "azul hielo", "en": "icy blue", "why": "cool", "instead": "#4FA3DB" }
+      ],
+      "combos": [
+        { "base": "#34497A", "color": "#FF7F50", "accent": "#FFF1D0", "es": "marino + coral + crema", "en": "navy + coral + cream" },
+        { "base": "#8B5A2B", "color": "#30C5BE", "accent": "#D4AF37", "es": "marrón + turquesa + dorado", "en": "brown + turquoise + gold" },
+        { "base": "#BBA57A", "color": "#E5432E", "accent": "#FFC512", "es": "caqui + tomate + girasol", "en": "khaki + tomato + sunflower" },
+        { "base": "#FFF1D0", "color": "#7CB342", "accent": "#FF9933", "es": "crema + verde pasto + mandarina", "en": "cream + grass green + tangerine" },
+        { "base": "#C19A6B", "color": "#4FA3DB", "accent": "#FFB07C", "es": "camel + celeste + durazno", "en": "camel + sky blue + peach" }
+      ]
+    },
+    {
+      "id": "brightSpring",
+      "season": "spring",
+      "traits": { "temp": "neutralWarm", "chroma": "bright", "contrast": "high" },
+      "neutrals": [
+        { "hex": "#FFFCF2", "es": "blanco tibio", "en": "warm white" },
+        { "hex": "#D2A679", "es": "camel claro", "en": "light camel" },
+        { "hex": "#7B4B2A", "es": "chocolate con leche", "en": "milk chocolate" },
+        { "hex": "#4A4A48", "es": "gris oscuro tibio", "en": "warm charcoal" },
+        { "hex": "#1F3A93", "es": "azul marino vivo", "en": "bright navy" }
+      ],
+      "colors": [
+        { "hex": "#E8352C", "es": "rojo amapola", "en": "poppy red" },
+        { "hex": "#FF6F59", "es": "coral vivo", "en": "bright coral" },
+        { "hex": "#F0428A", "es": "fucsia tibio", "en": "warm fuchsia" },
+        { "hex": "#FFD60A", "es": "amarillo vivo", "en": "bright yellow" },
+        { "hex": "#2EAA4A", "es": "verde kelly", "en": "kelly green" },
+        { "hex": "#00B5AD", "es": "turquesa", "en": "turquoise" },
+        { "hex": "#2D68C4", "es": "azul francia", "en": "royal blue" },
+        { "hex": "#8A4FD8", "es": "violeta", "en": "violet" }
+      ],
+      "lips": [
+        { "hex": "#E6567A", "es": "rosa tibio", "en": "warm pink" },
+        { "hex": "#F45B69", "es": "sandía", "en": "watermelon" },
+        { "hex": "#DD3A33", "es": "rojo amapola", "en": "poppy red" }
+      ],
+      "blush": [
+        { "hex": "#F87A6C", "es": "coral", "en": "coral" },
+        { "hex": "#F27A97", "es": "rosa vivo", "en": "clear pink" }
+      ],
+      "eyes": [
+        { "hex": "#EBCB9C", "es": "champagne", "en": "champagne" },
+        { "hex": "#B07A45", "es": "bronce", "en": "bronze" },
+        { "hex": "#1E8C8C", "es": "verde azulado", "en": "teal" }
+      ],
+      "hair": [
+        { "hex": "#C99A50", "es": "caramelo", "en": "caramel" },
+        { "hex": "#7A4E2D", "es": "castaño medio dorado", "en": "golden medium brown" },
+        { "hex": "#5C3A21", "es": "chocolate dorado", "en": "golden chocolate" }
+      ],
+      "metals": [
+        { "hex": "#E3B341", "es": "dorado brillante", "en": "bright gold" },
+        { "hex": "#C9CCD1", "es": "plateado pulido", "en": "polished silver" }
+      ],
+      "avoid": [
+        { "hex": "#C8B8A2", "es": "beige apagado", "en": "dusty beige", "why": "dull", "instead": "#D2A679" },
+        { "hex": "#8B7F75", "es": "topo", "en": "taupe", "why": "dull", "instead": "#4A4A48" },
+        { "hex": "#B48A9A", "es": "malva empolvado", "en": "dusty mauve", "why": "dull", "instead": "#F0428A" },
+        { "hex": "#6B6B4A", "es": "verde musgo", "en": "moss green", "why": "dull", "instead": "#2EAA4A" }
+      ],
+      "combos": [
+        { "base": "#1F3A93", "color": "#E8352C", "accent": "#FFFCF2", "es": "marino + amapola + blanco", "en": "navy + poppy + white" },
+        { "base": "#FFFCF2", "color": "#2EAA4A", "accent": "#F0428A", "es": "blanco + verde kelly + fucsia", "en": "white + kelly green + fuchsia" },
+        { "base": "#4A4A48", "color": "#8A4FD8", "accent": "#FFD60A", "es": "gris oscuro + violeta + amarillo", "en": "charcoal + violet + yellow" },
+        { "base": "#D2A679", "color": "#2D68C4", "accent": "#FF6F59", "es": "camel + azul francia + coral", "en": "camel + royal blue + coral" },
+        { "base": "#7B4B2A", "color": "#00B5AD", "accent": "#E3B341", "es": "chocolate + turquesa + dorado", "en": "chocolate + turquoise + gold" }
+      ]
+    },
+    {
+      "id": "lightSummer",
+      "season": "summer",
+      "traits": { "temp": "neutralCool", "chroma": "soft", "contrast": "low" },
+      "neutrals": [
+        { "hex": "#F7F5F0", "es": "blanco suave", "en": "soft white" },
+        { "hex": "#D7D7D9", "es": "gris perla", "en": "pearl gray" },
+        { "hex": "#B8A5A0", "es": "topo rosado", "en": "rosy taupe" },
+        { "hex": "#7D8FA8", "es": "azul pizarra claro", "en": "light slate" },
+        { "hex": "#4A5A7A", "es": "azul marino grisáceo", "en": "grayed navy" }
+      ],
+      "colors": [
+        { "hex": "#F2B8C6", "es": "rosa empolvado", "en": "powder pink" },
+        { "hex": "#EE8AB0", "es": "rosa chicle frío", "en": "cool bubblegum" },
+        { "hex": "#B07CB4", "es": "orquídea", "en": "orchid" },
+        { "hex": "#C8B6E2", "es": "lavanda", "en": "lavender" },
+        { "hex": "#8E9FDB", "es": "azul lavanda", "en": "periwinkle" },
+        { "hex": "#A7C7E7", "es": "celeste empolvado", "en": "powder blue" },
+        { "hex": "#8FD3C9", "es": "aguamarina fría", "en": "cool aqua" },
+        { "hex": "#A8DAB5", "es": "verde menta", "en": "mint" }
+      ],
+      "lips": [
+        { "hex": "#C98C9F", "es": "malva rosado", "en": "rosy mauve" },
+        { "hex": "#E58FA6", "es": "rosa", "en": "rose pink" },
+        { "hex": "#D86A8A", "es": "rosa frambuesa", "en": "raspberry pink" }
+      ],
+      "blush": [
+        { "hex": "#F1A7B8", "es": "rosa pétalo", "en": "petal pink" },
+        { "hex": "#E596A8", "es": "rosa frío", "en": "cool rose" }
+      ],
+      "eyes": [
+        { "hex": "#A79C9A", "es": "topo frío", "en": "cool taupe" },
+        { "hex": "#B9A6D6", "es": "lavanda", "en": "lavender" },
+        { "hex": "#8899AE", "es": "azul grisáceo", "en": "gray blue" }
+      ],
+      "hair": [
+        { "hex": "#E1CFA9", "es": "rubio beige", "en": "beige blonde" },
+        { "hex": "#D2C3A3", "es": "rubio ceniza", "en": "ash blonde" },
+        { "hex": "#9C8670", "es": "castaño claro ceniza", "en": "light ash brown" }
+      ],
+      "metals": [
+        { "hex": "#C0C0C0", "es": "plateado", "en": "silver" },
+        { "hex": "#E8E4D8", "es": "oro blanco", "en": "white gold" },
+        { "hex": "#E0B0A2", "es": "oro rosa", "en": "rose gold" }
+      ],
+      "avoid": [
+        { "hex": "#1A1A1A", "es": "negro", "en": "black", "why": "dark", "instead": "#4A5A7A" },
+        { "hex": "#FF7F00", "es": "naranja", "en": "orange", "why": "warm", "instead": "#F2B8C6" },
+        { "hex": "#D4A017", "es": "mostaza", "en": "mustard", "why": "warm", "instead": "#A8DAB5" },
+        { "hex": "#4A2C1D", "es": "chocolate amargo", "en": "dark chocolate", "why": "dark", "instead": "#B8A5A0" }
+      ],
+      "combos": [
+        { "base": "#4A5A7A", "color": "#F2B8C6", "accent": "#F7F5F0", "es": "marino + rosa empolvado + blanco", "en": "navy + powder pink + white" },
+        { "base": "#D7D7D9", "color": "#8E9FDB", "accent": "#C0C0C0", "es": "gris perla + pervinca + plata", "en": "pearl gray + periwinkle + silver" },
+        { "base": "#F7F5F0", "color": "#A8DAB5", "accent": "#A7C7E7", "es": "blanco + menta + celeste", "en": "white + mint + powder blue" },
+        { "base": "#B8A5A0", "color": "#B07CB4", "accent": "#C8B6E2", "es": "topo rosado + orquídea + lavanda", "en": "rosy taupe + orchid + lavender" },
+        { "base": "#7D8FA8", "color": "#EE8AB0", "accent": "#D7D7D9", "es": "pizarra + rosa chicle + perla", "en": "slate + bubblegum + pearl" }
+      ]
+    },
+    {
+      "id": "coolSummer",
+      "season": "summer",
+      "traits": { "temp": "cool", "chroma": "soft", "contrast": "medium" },
+      "neutrals": [
+        { "hex": "#F5F5F3", "es": "blanco suave", "en": "soft white" },
+        { "hex": "#9AA0A8", "es": "gris frío", "en": "cool gray" },
+        { "hex": "#9E8C8A", "es": "topo frío", "en": "cool taupe" },
+        { "hex": "#4B5563", "es": "gris pizarra oscuro", "en": "blue charcoal" },
+        { "hex": "#2C3E66", "es": "azul marino", "en": "navy" }
+      ],
+      "colors": [
+        { "hex": "#E07AA0", "es": "rosa frío", "en": "cool pink" },
+        { "hex": "#C2456E", "es": "frambuesa", "en": "raspberry" },
+        { "hex": "#C75B9B", "es": "fucsia suave", "en": "soft fuchsia" },
+        { "hex": "#7E4A7E", "es": "ciruela", "en": "plum" },
+        { "hex": "#A797D1", "es": "lavanda", "en": "lavender" },
+        { "hex": "#7C88CF", "es": "azul pervinca", "en": "periwinkle" },
+        { "hex": "#78A6D8", "es": "azul cielo frío", "en": "cool sky blue" },
+        { "hex": "#4FA38F", "es": "verde jade", "en": "jade" }
+      ],
+      "lips": [
+        { "hex": "#D97A9C", "es": "rosa frío", "en": "cool pink" },
+        { "hex": "#C2456E", "es": "frambuesa", "en": "raspberry" },
+        { "hex": "#9E3C63", "es": "frutos rojos", "en": "berry" }
+      ],
+      "blush": [
+        { "hex": "#E28AA6", "es": "rosa frío", "en": "cool pink" },
+        { "hex": "#C98EA6", "es": "rosa malva", "en": "mauve pink" }
+      ],
+      "eyes": [
+        { "hex": "#9A8E8E", "es": "topo frío", "en": "cool taupe" },
+        { "hex": "#6E7A8A", "es": "gris pizarra", "en": "slate" },
+        { "hex": "#8A6A8E", "es": "ciruela suave", "en": "soft plum" }
+      ],
+      "hair": [
+        { "hex": "#A89478", "es": "rubio ceniza oscuro", "en": "dark ash blonde" },
+        { "hex": "#6E5A4A", "es": "castaño ceniza", "en": "ash brown" },
+        { "hex": "#4E3D33", "es": "castaño frío", "en": "cool brown" }
+      ],
+      "metals": [
+        { "hex": "#C0C0C0", "es": "plateado", "en": "silver" },
+        { "hex": "#E5E4E2", "es": "platino", "en": "platinum" },
+        { "hex": "#E8E4D8", "es": "oro blanco", "en": "white gold" }
+      ],
+      "avoid": [
+        { "hex": "#FF7F00", "es": "naranja", "en": "orange", "why": "warm", "instead": "#C2456E" },
+        { "hex": "#D4A017", "es": "mostaza", "en": "mustard", "why": "warm", "instead": "#A797D1" },
+        { "hex": "#C19A6B", "es": "camel", "en": "camel", "why": "warm", "instead": "#9E8C8A" },
+        { "hex": "#708238", "es": "verde oliva", "en": "olive", "why": "warm", "instead": "#4FA38F" }
+      ],
+      "combos": [
+        { "base": "#2C3E66", "color": "#C2456E", "accent": "#F5F5F3", "es": "marino + frambuesa + blanco", "en": "navy + raspberry + white" },
+        { "base": "#9AA0A8", "color": "#7E4A7E", "accent": "#A797D1", "es": "gris + ciruela + lavanda", "en": "gray + plum + lavender" },
+        { "base": "#F5F5F3", "color": "#78A6D8", "accent": "#2C3E66", "es": "blanco + celeste + marino", "en": "white + sky blue + navy" },
+        { "base": "#4B5563", "color": "#4FA38F", "accent": "#C0C0C0", "es": "pizarra + jade + plata", "en": "slate + jade + silver" },
+        { "base": "#9E8C8A", "color": "#E07AA0", "accent": "#7C88CF", "es": "topo + rosa + pervinca", "en": "taupe + pink + periwinkle" }
+      ]
+    },
+    {
+      "id": "softSummer",
+      "season": "summer",
+      "traits": { "temp": "neutralCool", "chroma": "muted", "contrast": "low" },
+      "neutrals": [
+        { "hex": "#ECE6DC", "es": "blanco hueso", "en": "oyster" },
+        { "hex": "#A9A39B", "es": "gris piedra", "en": "stone gray" },
+        { "hex": "#8F8079", "es": "topo", "en": "taupe" },
+        { "hex": "#5A5C61", "es": "gris carbón suave", "en": "soft charcoal" },
+        { "hex": "#4C5B75", "es": "azul marino grisáceo", "en": "grayed navy" }
+      ],
+      "colors": [
+        { "hex": "#C58C98", "es": "rosa viejo", "en": "dusty rose" },
+        { "hex": "#B05C77", "es": "frambuesa apagada", "en": "soft raspberry" },
+        { "hex": "#A88BA1", "es": "malva", "en": "mauve" },
+        { "hex": "#7E5D78", "es": "ciruela apagada", "en": "muted plum" },
+        { "hex": "#A9A3C6", "es": "lavanda gris", "en": "heather" },
+        { "hex": "#6F86A6", "es": "azul pizarra", "en": "slate blue" },
+        { "hex": "#5E8C8C", "es": "verde azulado suave", "en": "soft teal" },
+        { "hex": "#9CAF9C", "es": "verde salvia", "en": "sage" }
+      ],
+      "lips": [
+        { "hex": "#B97585", "es": "rosa viejo", "en": "dusty rose" },
+        { "hex": "#A8707F", "es": "malva rosado", "en": "rosy mauve" },
+        { "hex": "#8E4A62", "es": "frutos rojos suave", "en": "soft berry" }
+      ],
+      "blush": [
+        { "hex": "#D3949F", "es": "rosa viejo", "en": "dusty rose" },
+        { "hex": "#C29AA6", "es": "malva suave", "en": "soft mauve" }
+      ],
+      "eyes": [
+        { "hex": "#8E827C", "es": "topo", "en": "taupe" },
+        { "hex": "#806878", "es": "ciruela suave", "en": "soft plum" },
+        { "hex": "#7C8B9A", "es": "gris azulado", "en": "gray blue" }
+      ],
+      "hair": [
+        { "hex": "#9F8E76", "es": "rubio ceniza oscuro", "en": "dark ash blonde" },
+        { "hex": "#7A6655", "es": "castaño medio frío", "en": "cool medium brown" },
+        { "hex": "#6A5A4D", "es": "castaño ceniza", "en": "ash brown" }
+      ],
+      "metals": [
+        { "hex": "#B5B5B5", "es": "plata mate", "en": "brushed silver" },
+        { "hex": "#8E9093", "es": "peltre", "en": "pewter" },
+        { "hex": "#C99A8E", "es": "oro rosa", "en": "rose gold" }
+      ],
+      "avoid": [
+        { "hex": "#1A1A1A", "es": "negro", "en": "black", "why": "dark", "instead": "#5A5C61" },
+        { "hex": "#FFFFFF", "es": "blanco puro", "en": "pure white", "why": "loud", "instead": "#ECE6DC" },
+        { "hex": "#FF7F00", "es": "naranja", "en": "orange", "why": "warm", "instead": "#C58C98" },
+        { "hex": "#FFF44F", "es": "amarillo limón", "en": "lemon yellow", "why": "loud", "instead": "#9CAF9C" }
+      ],
+      "combos": [
+        { "base": "#5A5C61", "color": "#C58C98", "accent": "#ECE6DC", "es": "carbón + rosa viejo + hueso", "en": "charcoal + dusty rose + oyster" },
+        { "base": "#8F8079", "color": "#5E8C8C", "accent": "#9CAF9C", "es": "topo + verde azulado + salvia", "en": "taupe + soft teal + sage" },
+        { "base": "#4C5B75", "color": "#A9A3C6", "accent": "#B5B5B5", "es": "marino + lavanda gris + plata", "en": "navy + heather + silver" },
+        { "base": "#ECE6DC", "color": "#6F86A6", "accent": "#B05C77", "es": "hueso + pizarra + frambuesa", "en": "oyster + slate blue + raspberry" },
+        { "base": "#A9A39B", "color": "#7E5D78", "accent": "#A88BA1", "es": "gris piedra + ciruela + malva", "en": "stone gray + plum + mauve" }
+      ]
+    },
+    {
+      "id": "softAutumn",
+      "season": "autumn",
+      "traits": { "temp": "neutralWarm", "chroma": "muted", "contrast": "low" },
+      "neutrals": [
+        { "hex": "#F1E6D2", "es": "crema tibia", "en": "warm cream" },
+        { "hex": "#D6C2A3", "es": "arena", "en": "sand" },
+        { "hex": "#B8956A", "es": "camel suave", "en": "soft camel" },
+        { "hex": "#8C7B6B", "es": "topo cálido", "en": "warm taupe" },
+        { "hex": "#6B4E3D", "es": "chocolate con leche", "en": "milk chocolate" }
+      ],
+      "colors": [
+        { "hex": "#D89A86", "es": "salmón apagado", "en": "soft salmon" },
+        { "hex": "#B97C78", "es": "rosa terroso", "en": "earthy rose" },
+        { "hex": "#B8765E", "es": "terracota suave", "en": "soft terracotta" },
+        { "hex": "#C9A646", "es": "mostaza suave", "en": "soft mustard" },
+        { "hex": "#9DA982", "es": "verde salvia", "en": "sage" },
+        { "hex": "#7D7A4B", "es": "verde oliva", "en": "olive" },
+        { "hex": "#5E8A84", "es": "verde azulado apagado", "en": "muted teal" },
+        { "hex": "#4E6E74", "es": "azul petróleo apagado", "en": "muted petrol" }
+      ],
+      "lips": [
+        { "hex": "#BC8A7A", "es": "nude rosado tibio", "en": "warm rosy nude" },
+        { "hex": "#A86B63", "es": "rosa canela", "en": "cinnamon rose" },
+        { "hex": "#A85F4B", "es": "terracota", "en": "terracotta" }
+      ],
+      "blush": [
+        { "hex": "#DDA08A", "es": "durazno suave", "en": "soft peach" },
+        { "hex": "#C98A80", "es": "rosa terroso", "en": "earthy rose" }
+      ],
+      "eyes": [
+        { "hex": "#A27D57", "es": "bronce suave", "en": "soft bronze" },
+        { "hex": "#8C7B6B", "es": "topo cálido", "en": "warm taupe" },
+        { "hex": "#6F6B45", "es": "verde oliva", "en": "olive" }
+      ],
+      "hair": [
+        { "hex": "#A88A5E", "es": "rubio oscuro dorado", "en": "dark golden blonde" },
+        { "hex": "#8A6A48", "es": "castaño claro cálido", "en": "warm light brown" },
+        { "hex": "#7B5A3C", "es": "avellana", "en": "hazelnut" }
+      ],
+      "metals": [
+        { "hex": "#B8963E", "es": "oro viejo", "en": "antique gold" },
+        { "hex": "#8C6A3A", "es": "bronce", "en": "bronze" },
+        { "hex": "#C9967F", "es": "oro rosa", "en": "rose gold" }
+      ],
+      "avoid": [
+        { "hex": "#1A1A1A", "es": "negro", "en": "black", "why": "dark", "instead": "#6B4E3D" },
+        { "hex": "#FFFFFF", "es": "blanco puro", "en": "pure white", "why": "loud", "instead": "#F1E6D2" },
+        { "hex": "#FF1493", "es": "fucsia", "en": "fuchsia", "why": "loud", "instead": "#B97C78" },
+        { "hex": "#0047FF", "es": "azul eléctrico", "en": "electric blue", "why": "loud", "instead": "#4E6E74" }
+      ],
+      "combos": [
+        { "base": "#6B4E3D", "color": "#5E8A84", "accent": "#D89A86", "es": "chocolate + verde azulado + salmón", "en": "chocolate + muted teal + salmon" },
+        { "base": "#D6C2A3", "color": "#9DA982", "accent": "#B97C78", "es": "arena + salvia + rosa terroso", "en": "sand + sage + earthy rose" },
+        { "base": "#8C7B6B", "color": "#B8765E", "accent": "#C9A646", "es": "topo + terracota + mostaza", "en": "taupe + terracotta + mustard" },
+        { "base": "#F1E6D2", "color": "#4E6E74", "accent": "#B8963E", "es": "crema + petróleo + oro viejo", "en": "cream + petrol + antique gold" },
+        { "base": "#B8956A", "color": "#7D7A4B", "accent": "#F1E6D2", "es": "camel + oliva + crema", "en": "camel + olive + cream" }
+      ]
+    },
+    {
+      "id": "warmAutumn",
+      "season": "autumn",
+      "traits": { "temp": "warm", "chroma": "rich", "contrast": "medium" },
+      "neutrals": [
+        { "hex": "#F3E2C3", "es": "crema", "en": "cream" },
+        { "hex": "#A08C5B", "es": "caqui", "en": "khaki" },
+        { "hex": "#B5814A", "es": "camel", "en": "camel" },
+        { "hex": "#5A3A22", "es": "marrón chocolate", "en": "chocolate brown" },
+        { "hex": "#556B2F", "es": "verde oliva oscuro", "en": "dark olive" }
+      ],
+      "colors": [
+        { "hex": "#E07B2C", "es": "calabaza", "en": "pumpkin" },
+        { "hex": "#D9694A", "es": "coral tostado", "en": "burnt coral" },
+        { "hex": "#C0583A", "es": "terracota", "en": "terracotta" },
+        { "hex": "#A0461E", "es": "óxido", "en": "rust" },
+        { "hex": "#D4A017", "es": "mostaza", "en": "mustard" },
+        { "hex": "#7A7B2B", "es": "verde oliva", "en": "olive" },
+        { "hex": "#3F5B32", "es": "verde bosque", "en": "forest green" },
+        { "hex": "#2F7F7A", "es": "verde azulado", "en": "teal" }
+      ],
+      "lips": [
+        { "hex": "#B87458", "es": "nude canela", "en": "cinnamon nude" },
+        { "hex": "#B5543A", "es": "terracota", "en": "terracotta" },
+        { "hex": "#9C3B2A", "es": "ladrillo", "en": "brick" }
+      ],
+      "blush": [
+        { "hex": "#D98C68", "es": "durazno tostado", "en": "toasted peach" },
+        { "hex": "#C2765A", "es": "terracota suave", "en": "soft terracotta" }
+      ],
+      "eyes": [
+        { "hex": "#9C6A35", "es": "bronce", "en": "bronze" },
+        { "hex": "#B87333", "es": "cobre", "en": "copper" },
+        { "hex": "#6B6A2E", "es": "verde musgo", "en": "moss" }
+      ],
+      "hair": [
+        { "hex": "#A86A35", "es": "caramelo", "en": "caramel" },
+        { "hex": "#A0522D", "es": "cobrizo", "en": "auburn" },
+        { "hex": "#5C3A21", "es": "chocolate cálido", "en": "warm chocolate" }
+      ],
+      "metals": [
+        { "hex": "#D4AF37", "es": "dorado", "en": "gold" },
+        { "hex": "#B87333", "es": "cobre", "en": "copper" },
+        { "hex": "#8C6A3A", "es": "bronce", "en": "bronze" }
+      ],
+      "avoid": [
+        { "hex": "#1A1A1A", "es": "negro", "en": "black", "why": "dark", "instead": "#5A3A22" },
+        { "hex": "#8A8D93", "es": "gris frío", "en": "cool gray", "why": "cool", "instead": "#A08C5B" },
+        { "hex": "#FF69B4", "es": "rosa chicle", "en": "bubblegum pink", "why": "cool", "instead": "#D9694A" },
+        { "hex": "#D6ECF5", "es": "azul hielo", "en": "icy blue", "why": "cool", "instead": "#2F7F7A" }
+      ],
+      "combos": [
+        { "base": "#5A3A22", "color": "#A0461E", "accent": "#D4A017", "es": "chocolate + óxido + mostaza", "en": "chocolate + rust + mustard" },
+        { "base": "#F3E2C3", "color": "#2F7F7A", "accent": "#D9694A", "es": "crema + verde azulado + coral", "en": "cream + teal + burnt coral" },
+        { "base": "#556B2F", "color": "#E07B2C", "accent": "#F3E2C3", "es": "oliva + calabaza + crema", "en": "olive + pumpkin + cream" },
+        { "base": "#B5814A", "color": "#3F5B32", "accent": "#D4AF37", "es": "camel + verde bosque + dorado", "en": "camel + forest green + gold" },
+        { "base": "#A08C5B", "color": "#C0583A", "accent": "#B87333", "es": "caqui + terracota + cobre", "en": "khaki + terracotta + copper" }
+      ]
+    },
+    {
+      "id": "deepAutumn",
+      "season": "autumn",
+      "traits": { "temp": "neutralWarm", "chroma": "rich", "contrast": "high" },
+      "neutrals": [
+        { "hex": "#F2E8D5", "es": "marfil tibio", "en": "warm ivory" },
+        { "hex": "#9A6B3F", "es": "camel tostado", "en": "toasted camel" },
+        { "hex": "#4B5320", "es": "verde oliva oscuro", "en": "dark olive" },
+        { "hex": "#3B2418", "es": "chocolate amargo", "en": "dark chocolate" },
+        { "hex": "#3F3B37", "es": "gris carbón tibio", "en": "warm charcoal" }
+      ],
+      "colors": [
+        { "hex": "#CC5500", "es": "naranja quemado", "en": "burnt orange" },
+        { "hex": "#9B2D20", "es": "rojo ladrillo", "en": "brick red" },
+        { "hex": "#7B1E1E", "es": "granate", "en": "garnet" },
+        { "hex": "#4E2A3A", "es": "berenjena", "en": "aubergine" },
+        { "hex": "#B8860B", "es": "mostaza oscura", "en": "dark mustard" },
+        { "hex": "#2E4F2F", "es": "verde bosque", "en": "forest green" },
+        { "hex": "#135E5E", "es": "verde azulado profundo", "en": "deep teal" },
+        { "hex": "#1E4A5A", "es": "azul petróleo", "en": "petrol blue" }
+      ],
+      "lips": [
+        { "hex": "#8A4B36", "es": "canela oscura", "en": "dark cinnamon" },
+        { "hex": "#8E2B1F", "es": "rojo ladrillo", "en": "brick red" },
+        { "hex": "#6E1F24", "es": "granate", "en": "garnet" }
+      ],
+      "blush": [
+        { "hex": "#C0735A", "es": "durazno tostado", "en": "toasted peach" },
+        { "hex": "#B35B44", "es": "terracota", "en": "terracotta" }
+      ],
+      "eyes": [
+        { "hex": "#7A5230", "es": "bronce oscuro", "en": "dark bronze" },
+        { "hex": "#A0522D", "es": "cobre", "en": "copper" },
+        { "hex": "#4B5320", "es": "verde oliva oscuro", "en": "dark olive" }
+      ],
+      "hair": [
+        { "hex": "#7A3517", "es": "cobrizo oscuro", "en": "dark auburn" },
+        { "hex": "#5A2A1C", "es": "caoba", "en": "mahogany" },
+        { "hex": "#3E2619", "es": "castaño chocolate", "en": "chocolate brown" }
+      ],
+      "metals": [
+        { "hex": "#B8963E", "es": "oro viejo", "en": "antique gold" },
+        { "hex": "#8C6A3A", "es": "bronce", "en": "bronze" },
+        { "hex": "#B87333", "es": "cobre", "en": "copper" }
+      ],
+      "avoid": [
+        { "hex": "#F8C8DC", "es": "rosa pastel", "en": "pastel pink", "why": "pale", "instead": "#7B1E1E" },
+        { "hex": "#BFE3F5", "es": "celeste pastel", "en": "pastel blue", "why": "pale", "instead": "#1E4A5A" },
+        { "hex": "#C8B6E2", "es": "lavanda", "en": "lavender", "why": "pale", "instead": "#4E2A3A" },
+        { "hex": "#C0C0C0", "es": "gris plata", "en": "silver gray", "why": "cool", "instead": "#3F3B37" }
+      ],
+      "combos": [
+        { "base": "#3B2418", "color": "#135E5E", "accent": "#CC5500", "es": "chocolate + verde azulado + naranja", "en": "chocolate + deep teal + burnt orange" },
+        { "base": "#F2E8D5", "color": "#7B1E1E", "accent": "#B8963E", "es": "marfil + granate + oro viejo", "en": "ivory + garnet + antique gold" },
+        { "base": "#9A6B3F", "color": "#2E4F2F", "accent": "#B8860B", "es": "camel + verde bosque + mostaza", "en": "camel + forest green + mustard" },
+        { "base": "#3F3B37", "color": "#9B2D20", "accent": "#F2E8D5", "es": "carbón + ladrillo + marfil", "en": "charcoal + brick + ivory" },
+        { "base": "#4B5320", "color": "#4E2A3A", "accent": "#B87333", "es": "oliva + berenjena + cobre", "en": "olive + aubergine + copper" }
+      ]
+    },
+    {
+      "id": "deepWinter",
+      "season": "winter",
+      "traits": { "temp": "neutralCool", "chroma": "rich", "contrast": "high" },
+      "neutrals": [
+        { "hex": "#FFFFFF", "es": "blanco puro", "en": "pure white" },
+        { "hex": "#36363A", "es": "gris carbón", "en": "charcoal" },
+        { "hex": "#3A2A26", "es": "café espresso", "en": "espresso" },
+        { "hex": "#14213D", "es": "azul marino profundo", "en": "deep navy" },
+        { "hex": "#111111", "es": "negro", "en": "black" }
+      ],
+      "colors": [
+        { "hex": "#C8102E", "es": "rojo verdadero", "en": "true red" },
+        { "hex": "#800020", "es": "borgoña", "en": "burgundy" },
+        { "hex": "#C71585", "es": "fucsia", "en": "magenta" },
+        { "hex": "#5B1A4A", "es": "ciruela profunda", "en": "deep plum" },
+        { "hex": "#5B2C83", "es": "púrpura", "en": "royal purple" },
+        { "hex": "#0F52BA", "es": "azul zafiro", "en": "sapphire" },
+        { "hex": "#00586A", "es": "verde azulado profundo", "en": "deep teal" },
+        { "hex": "#046B4A", "es": "esmeralda", "en": "emerald" }
+      ],
+      "lips": [
+        { "hex": "#8B1E4F", "es": "frutos rojos", "en": "berry" },
+        { "hex": "#B5121B", "es": "rojo verdadero", "en": "true red" },
+        { "hex": "#6E1428", "es": "vino", "en": "wine" }
+      ],
+      "blush": [
+        { "hex": "#C2416B", "es": "frambuesa", "en": "raspberry" },
+        { "hex": "#9C4A6E", "es": "ciruela suave", "en": "soft plum" }
+      ],
+      "eyes": [
+        { "hex": "#36363A", "es": "gris carbón", "en": "charcoal" },
+        { "hex": "#5B1A4A", "es": "ciruela", "en": "plum" },
+        { "hex": "#0B6E4F", "es": "verde esmeralda", "en": "emerald" }
+      ],
+      "hair": [
+        { "hex": "#3A2C27", "es": "chocolate oscuro frío", "en": "cool dark chocolate" },
+        { "hex": "#2E1F1A", "es": "castaño espresso", "en": "espresso brown" },
+        { "hex": "#1C1A1A", "es": "negro natural", "en": "soft black" }
+      ],
+      "metals": [
+        { "hex": "#C0C0C0", "es": "plateado", "en": "silver" },
+        { "hex": "#E5E4E2", "es": "platino", "en": "platinum" },
+        { "hex": "#53565A", "es": "metal oscuro", "en": "gunmetal" }
+      ],
+      "avoid": [
+        { "hex": "#FFCBA4", "es": "durazno", "en": "peach", "why": "warm", "instead": "#C8102E" },
+        { "hex": "#D8C3A5", "es": "beige", "en": "beige", "why": "warm", "instead": "#FFFFFF" },
+        { "hex": "#C19A6B", "es": "camel", "en": "camel", "why": "warm", "instead": "#3A2A26" },
+        { "hex": "#FF7F00", "es": "naranja", "en": "orange", "why": "warm", "instead": "#C8102E" }
+      ],
+      "combos": [
+        { "base": "#111111", "color": "#C8102E", "accent": "#FFFFFF", "es": "negro + rojo + blanco", "en": "black + red + white" },
+        { "base": "#14213D", "color": "#046B4A", "accent": "#C0C0C0", "es": "marino + esmeralda + plata", "en": "navy + emerald + silver" },
+        { "base": "#36363A", "color": "#C71585", "accent": "#FFFFFF", "es": "carbón + fucsia + blanco", "en": "charcoal + magenta + white" },
+        { "base": "#FFFFFF", "color": "#0F52BA", "accent": "#800020", "es": "blanco + zafiro + borgoña", "en": "white + sapphire + burgundy" },
+        { "base": "#3A2A26", "color": "#00586A", "accent": "#E5E4E2", "es": "café + verde azulado + platino", "en": "espresso + deep teal + platinum" }
+      ]
+    },
+    {
+      "id": "coolWinter",
+      "season": "winter",
+      "traits": { "temp": "cool", "chroma": "clear", "contrast": "high" },
+      "neutrals": [
+        { "hex": "#FFFFFF", "es": "blanco puro", "en": "pure white" },
+        { "hex": "#708090", "es": "gris pizarra", "en": "slate gray" },
+        { "hex": "#36454F", "es": "gris carbón", "en": "charcoal" },
+        { "hex": "#1C2A4A", "es": "azul marino", "en": "navy" },
+        { "hex": "#111111", "es": "negro", "en": "black" }
+      ],
+      "colors": [
+        { "hex": "#F7D6E6", "es": "rosa hielo", "en": "icy pink" },
+        { "hex": "#D1007A", "es": "fucsia", "en": "fuchsia" },
+        { "hex": "#C3002F", "es": "rojo azulado", "en": "blue red" },
+        { "hex": "#6A0DAD", "es": "púrpura", "en": "purple" },
+        { "hex": "#2541B2", "es": "azul francia", "en": "royal blue" },
+        { "hex": "#D6ECF5", "es": "azul hielo", "en": "icy blue" },
+        { "hex": "#009B77", "es": "esmeralda", "en": "emerald" },
+        { "hex": "#01796F", "es": "verde pino", "en": "pine green" }
+      ],
+      "lips": [
+        { "hex": "#C2185B", "es": "fucsia", "en": "fuchsia" },
+        { "hex": "#B0003A", "es": "rojo azulado", "en": "blue red" },
+        { "hex": "#6B1E4A", "es": "ciruela", "en": "plum" }
+      ],
+      "blush": [
+        { "hex": "#E07A9B", "es": "rosa frío", "en": "cool pink" },
+        { "hex": "#C2416B", "es": "frambuesa", "en": "raspberry" }
+      ],
+      "eyes": [
+        { "hex": "#A8A9AD", "es": "gris plata", "en": "silver gray" },
+        { "hex": "#1C2A4A", "es": "azul marino", "en": "navy" },
+        { "hex": "#5B2A5A", "es": "berenjena", "en": "aubergine" }
+      ],
+      "hair": [
+        { "hex": "#BFC1C2", "es": "gris plata", "en": "silver gray" },
+        { "hex": "#3B302A", "es": "castaño oscuro ceniza", "en": "dark ash brown" },
+        { "hex": "#121418", "es": "negro azulado", "en": "blue black" }
+      ],
+      "metals": [
+        { "hex": "#C0C0C0", "es": "plateado", "en": "silver" },
+        { "hex": "#E5E4E2", "es": "platino", "en": "platinum" },
+        { "hex": "#E8E4D8", "es": "oro blanco", "en": "white gold" }
+      ],
+      "avoid": [
+        { "hex": "#FF7F00", "es": "naranja", "en": "orange", "why": "warm", "instead": "#C3002F" },
+        { "hex": "#D4A017", "es": "mostaza", "en": "mustard", "why": "warm", "instead": "#009B77" },
+        { "hex": "#C19A6B", "es": "camel", "en": "camel", "why": "warm", "instead": "#708090" },
+        { "hex": "#708238", "es": "verde oliva", "en": "olive", "why": "warm", "instead": "#01796F" }
+      ],
+      "combos": [
+        { "base": "#1C2A4A", "color": "#F7D6E6", "accent": "#D1007A", "es": "marino + rosa hielo + fucsia", "en": "navy + icy pink + fuchsia" },
+        { "base": "#111111", "color": "#C3002F", "accent": "#FFFFFF", "es": "negro + rojo azulado + blanco", "en": "black + blue red + white" },
+        { "base": "#36454F", "color": "#009B77", "accent": "#D6ECF5", "es": "carbón + esmeralda + azul hielo", "en": "charcoal + emerald + icy blue" },
+        { "base": "#708090", "color": "#6A0DAD", "accent": "#F7D6E6", "es": "pizarra + púrpura + rosa hielo", "en": "slate + purple + icy pink" },
+        { "base": "#FFFFFF", "color": "#2541B2", "accent": "#C0C0C0", "es": "blanco + azul francia + plata", "en": "white + royal blue + silver" }
+      ]
+    },
+    {
+      "id": "brightWinter",
+      "season": "winter",
+      "traits": { "temp": "neutralCool", "chroma": "bright", "contrast": "high" },
+      "neutrals": [
+        { "hex": "#FFFFFF", "es": "blanco puro", "en": "pure white" },
+        { "hex": "#DCE3EA", "es": "gris hielo", "en": "icy gray" },
+        { "hex": "#333740", "es": "gris carbón", "en": "charcoal" },
+        { "hex": "#1B2A6B", "es": "azul noche", "en": "midnight blue" },
+        { "hex": "#111111", "es": "negro", "en": "black" }
+      ],
+      "colors": [
+        { "hex": "#DC143C", "es": "carmín", "en": "crimson" },
+        { "hex": "#FF1C8E", "es": "fucsia eléctrico", "en": "hot pink" },
+        { "hex": "#7B2FBE", "es": "violeta", "en": "violet" },
+        { "hex": "#0047AB", "es": "azul cobalto", "en": "cobalt" },
+        { "hex": "#00B2CA", "es": "turquesa vivo", "en": "bright turquoise" },
+        { "hex": "#00A36C", "es": "verde esmeralda", "en": "emerald" },
+        { "hex": "#C9F2E6", "es": "menta hielo", "en": "icy mint" },
+        { "hex": "#FFF44F", "es": "amarillo limón", "en": "lemon yellow" }
+      ],
+      "lips": [
+        { "hex": "#E8508A", "es": "rosa vivo", "en": "bright pink" },
+        { "hex": "#E0218A", "es": "fucsia", "en": "fuchsia" },
+        { "hex": "#C8102E", "es": "rojo carmín", "en": "crimson red" }
+      ],
+      "blush": [
+        { "hex": "#F06292", "es": "rosa vivo", "en": "bright pink" },
+        { "hex": "#D6336C", "es": "frambuesa", "en": "raspberry" }
+      ],
+      "eyes": [
+        { "hex": "#C9CCD1", "es": "plata brillante", "en": "bright silver" },
+        { "hex": "#333740", "es": "gris carbón", "en": "charcoal" },
+        { "hex": "#0047AB", "es": "azul cobalto", "en": "cobalt" }
+      ],
+      "hair": [
+        { "hex": "#4A3530", "es": "chocolate frío", "en": "cool chocolate" },
+        { "hex": "#3A2A22", "es": "castaño oscuro", "en": "dark brown" },
+        { "hex": "#1B1B1B", "es": "negro", "en": "black" }
+      ],
+      "metals": [
+        { "hex": "#C9CCD1", "es": "plateado pulido", "en": "polished silver" },
+        { "hex": "#E5E4E2", "es": "platino", "en": "platinum" },
+        { "hex": "#E8E4D8", "es": "oro blanco", "en": "white gold" }
+      ],
+      "avoid": [
+        { "hex": "#C8B8A2", "es": "beige apagado", "en": "dusty beige", "why": "dull", "instead": "#DCE3EA" },
+        { "hex": "#C58C98", "es": "rosa viejo", "en": "dusty rose", "why": "dull", "instead": "#FF1C8E" },
+        { "hex": "#C19A6B", "es": "camel", "en": "camel", "why": "warm", "instead": "#333740" },
+        { "hex": "#708238", "es": "verde oliva", "en": "olive", "why": "dull", "instead": "#00A36C" }
+      ],
+      "combos": [
+        { "base": "#111111", "color": "#FF1C8E", "accent": "#FFFFFF", "es": "negro + fucsia + blanco", "en": "black + hot pink + white" },
+        { "base": "#1B2A6B", "color": "#DC143C", "accent": "#DCE3EA", "es": "azul noche + carmín + gris hielo", "en": "midnight + crimson + icy gray" },
+        { "base": "#FFFFFF", "color": "#0047AB", "accent": "#FFF44F", "es": "blanco + cobalto + limón", "en": "white + cobalt + lemon" },
+        { "base": "#333740", "color": "#00B2CA", "accent": "#C9F2E6", "es": "carbón + turquesa + menta", "en": "charcoal + turquoise + mint" },
+        { "base": "#DCE3EA", "color": "#7B2FBE", "accent": "#00A36C", "es": "gris hielo + violeta + esmeralda", "en": "icy gray + violet + emerald" }
+      ]
+    }
+  ]
+}

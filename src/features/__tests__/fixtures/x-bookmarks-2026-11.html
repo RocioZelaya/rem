@@ -1,0 +1,86 @@
+<script>/* recorte real de x.com, nov 2026 */ $_TSR.x={messagesBeforeDehydration:$R[18]=[$R[19]={kind:0,requestId:0,key:"MM03-j3f92mPdpwfwhZzcA{\"__relay_internal__pv__xclientsfeaturesappviewerisloggedinrelayprovider\":true}",name:"viewerQuery"},$R[20]={kind:0,requestId:1,key:"C52j7bLybh-yjwKB0icWqQ{}",name:"sidebarPaymentsQuery"},$R[21]={kind:1,requestId:1,key:"C52j7bLybh-yjwKB0icWqQ{}",result:$R[22]={kind:"Result.Ok",value:"{\"data\":{\"omitted\":true}}"}},$R[23]={kind:1,requestId:0,key:"MM03-j3f92mPdpwfwhZzcA{\"__relay_internal__pv__xclientsfeaturesappviewerisloggedinrelayprovider\":true}",result:$R[24]={kind:"Result.Ok",value:"{\"data\":{\"omitted\":true}}"}},$R[25]={kind:0,requestId:2,key:"A_1lpynKo-tk9chYtEtYFw{\"__relay_internal__pv__liveeventpostcontextenabledrelayprovider\":true,\"__relay_internal__pv__postctafetchenabledrelayprovider\":false,\"__relay_internal__pv__replydownvoteenabledrelayprovider\":false,\"__relay_internal__pv__sportspostcontextenabledrelayprovider\":true,\"__relay_internal__pv__xclientsfeaturesappviewerisloggedinrelayprovider\":true,\"__relay_internal__pv__xclientsfeaturestranslationgroktranslatedpostenabledrelayprovider\":true,\"__relay_internal__pv__xclientsfeaturestranslationnoteautotranslationenabledrelayprovider\":true,\"__relay_internal__pv__xclientsfeaturestweetcomponentsgrokanalyzepostrelayprovider\":true,\"count\":20,\"cursor\":null}",name:"BookmarkTimeline"}],graphqlRequestStream:$R[26]=($R[27]=(stream) => new ReadableStream({ start(controller) {
+	stream.on({
+		next(value) {
+			try {
+				controller.enqueue(value);
+			} catch (_error) {}
+		},
+		throw(value) {
+			controller.error(value);
+		},
+		return() {
+			try {
+				controller.close();
+			} catch (_error) {}
+		}
+	});
+} }))($R[28]=($R[29]=() => {
+	const buffer = [];
+	const listeners = [];
+	let alive = true;
+	let success = false;
+	let count = 0;
+	const internal = {
+		flush(value, mode, x) {
+			for (x = 0; x < count; x++) {
+				const listener = listeners[x];
+				if (listener) listener[mode](value);
+			}
+		},
+		up(listener, x, z, current) {
+			for (x = 0, z = buffer.length; x < z; x++) {
+				current = buffer[x];
+				if (!alive && x === z - 1) listener[success ? "return" : "throw"](current);
+				else listener.next(current);
+			}
+		},
+		on(listener, temp = 0) {
+			let subscribed = alive;
+			if (alive) {
+				for (temp = 0; temp < count; temp++) if (!listeners[temp]) break;
+				if (temp === count) count++;
+				listeners[temp] = listener;
+			}
+			internal.up(listener);
+			return () => {
+				if (alive && subscribed) {
+					subscribed = false;
+					listeners[temp] = void 0;
+					while (count > 0 && !listeners[count - 1]) count--;
+					listeners.length = count;
+				}
+			};
+		}
+	};
+	return {
+		__SEROVAL_STREAM__: true,
+		on(listener) {
+			return internal.on(listener);
+		},
+		next(value) {
+			if (alive) {
+				buffer.push(value);
+				internal.flush(value, "next");
+			}
+		},
+		throw(value) {
+			if (alive) {
+				buffer.push(value);
+				internal.flush(value, "throw");
+				alive = false;
+				success = false;
+				listeners.length = 0;
+			}
+		},
+		return(value) {
+			if (alive) {
+				buffer.push(value);
+				internal.flush(value, "return");
+				alive = false;
+				success = true;
+				listeners.length = 0;
+			}
+		}
+	};
+})())}})($R["tsr"]);{let s=document.currentScript,p;while((p=s.previousElementSibling)&&p.hasAttribute('data-tsr-stream-part'))p.remove();s.remove()}</script>
+<script>($R=>$R[28].next($R[30]={kind:1,requestId:2,key:"A_1lpynKo-tk9chYtEtYFw{\"__relay_internal__pv__liveeventpostcontextenabledrelayprovider\":true,\"__relay_internal__pv__postctafetchenabledrelayprovider\":false,\"__relay_internal__pv__replydownvoteenabledrelayprovider\":false,\"__relay_internal__pv__sportspostcontextenabledrelayprovider\":true,\"__relay_internal__pv__xclientsfeaturesappviewerisloggedinrelayprovider\":true,\"__relay_internal__pv__xclientsfeaturestranslationgroktranslatedpostenabledrelayprovider\":true,\"__relay_internal__pv__xclientsfeaturestranslationnoteautotranslationenabledrelayprovider\":true,\"__relay_internal__pv__xclientsfeaturestweetcomponentsgrokanalyzepostrelayprovider\":true,\"count\":20,\"cursor\":null}",result:$R[31]={kind:"Result.Ok",value:"{\"data\":{\"bookmark_timeline_v2\":{\"id\":\"VGltZWxpbmU6DAB1AAA=\",\"timeline\":{\"id\":\"BookmarksByTime-1000000001\",\"instructions\":[{\"__typename\":\"TimelineAddEntries\",\"entries\":[{\"content\":{\"__typename\":\"TimelineTimelineItem\",\"content\":{\"__isTimelineTimelineItemContent\":\"TimelineTweet\",\"__typename\":\"TimelineTweet\",\"display_type\":\"Tweet\",\"tweet_results\":{\"id\":\"VHdlZXRSZXN1bHRzOjIxMjA3NDQ4NzYwNjExNTU2NTY=\",\"rest_id\":\"2120744876061155656\",\"result\":{\"__isTweetResult\":\"Tweet\",\"__typename\":\"Tweet\",\"cashtag_attachments\":[],\"conversation_muted\":false,\"core\":{\"user_results\":{\"id\":\"VXNlclJlc3VsdHM6MjA5ODAxODUyMzcwNDY4MDQ0OA==\",\"result\":{\"__typename\":\"User\",\"avatar\":{\"image_url\":\"https://pbs.twimg.com/profile_images/1/u15_normal.jpg\"},\"core\":{\"name\":\"Persona 16\",\"screen_name\":\"usuaria16\"},\"follow_request_sent\":false,\"id\":\"VXNlcjoyMDk4MDE4NTIzNzA0NjgwNDQ4\",\"identity_profile_labels_highlighted_label\":{},\"is_following\":false,\"location\":{\"location\":\"algún lugar\"},\"parody_commentary_fan_label\":\"None\",\"pinned_items\":{\"tweet_ids_str\":[\"2120744876061155656\"]},\"privacy\":{\"protected\":false},\"profile_bio\":{\"description\":\"bio de prueba\"},\"profile_image_shape\":\"Circle\",\"profile_translation\":{\"translator_type_enum\":\"None\"},\"relationship_counts\":{\"followers\":3195,\"following\":1921},\"relationship_perspectives\":{\"blocking\":false,\"followed_by\":false,\"following\":false,\"muting\":false},\"rest_id\":\"2098018523704680448\",\"super_follow_eligible\":false,\"super_followed_by\":false,\"super_following\":false,\"tweet_counts\":{\"tweets\":775},\"verification\":{\"is_blue_verified\":true}}}},\"counts\":{\"bookmark_count\":3189,\"favorite_count\":5160,\"quote_count\":33,\"reply_count\":3,\"retweet_count\":222},\"details\":{\"cashtag_entities\":[],\"created_at_ms\":1794459954000,\"display_text_range\":[0,18],\"full_text\":\"texto de prueba 35 https://t.co/wCR1oe4Y0F\",\"hashtag_entities\":[],\"smarttags\":[]},\"grok_analysis_button\":true,\"grok_translated_post_with_availability\":{\"__typename\":\"ApiGrokTranslateResponse\",\"is_available\":false},\"id\":\"VHdlZXQ6MjEyMDc0NDg3NjA2MTE1NTY1Ng==\",\"legacy\":{\"conversation_id_str\":\"2120744876061155656\",\"entities\":{\"media\":[{\"expanded_url\":\"https://x.com/usuaria/status/2120744876061155656/photo/1\"},{\"expanded_url\":\"https://x.com/usuaria/status/2120744876061155656/photo/1\"}]},\"lang\":\"en\",\"possibly_sensitive\":false},\"media_entities2\":[{\"expanded_url\":\"https://x.com/usuaria/status/2120744876061155656/photo/1\",\"ext_playlists\":[],\"id_str\":\"2120744861125292033\",\"indices\":[75,98],\"media_url_https\":\"https://pbs.twimg.com/media/HW5mNwqbsAE7xg1.jpg\",\"original_info\":{\"height\":1365,\"width\":1200},\"type\":\"photo\"},{\"expanded_url\":\"https://x.com/usuaria/status/2120744876061155656/photo/1\",\"ext_playlists\":[],\"id_str\":\"2120744860953288704\",\"indices\":[75,98],\"media_url_https\":\"https://pbs.twimg.com/media/HW5mNwBbIAAiS60.jpg\",\"original_info\":{\"height\":1349,\"width\":1061},\"type\":\"photo\"}],\"mention_entities\":[],\"perspective\":{\"bookmarked\":true,\"favorited\":true,\"retweeted\":false},\"quick_promote_eligibility\":{\"eligibility\":\"IneligibleNotVerified\"},\"rest_id\":\"2120744876061155656\",\"url_entities\":[],\"views\":{\"count\":\"319479\"}}}}},\"entry_id\":\"tweet-2120744876061155656\",\"sort_index\":\"1881667046061590101\"},{\"content\":{\"__typename\":\"TimelineTimelineItem\",\"content\":{\"__isTimelineTimelineItemContent\":\"TimelineTweet\",\"__typename\":\"TimelineTweet\",\"display_type\":\"Tweet\",\"tweet_results\":{\"id\":\"VHdlZXRSZXN1bHRzOjIxMTk4OTYxNDIzMDU3ODQyNDI=\",\"rest_id\":\"2119896142305784242\",\"result\":{\"__isTweetResult\":\"Tweet\",\"__typename\":\"Tweet\",\"cashtag_attachments\":[],\"conversation_muted\":false,\"core\":{\"user_results\":{\"id\":\"VXNlclJlc3VsdHM6MTYyNjYzNzg0NzMxODEzNDc4NA==\",\"result\":{\"__typename\":\"User\",\"avatar\":{\"image_url\":\"https://pbs.twimg.com/profile_images/1/u16_normal.jpg\"},\"core\":{\"name\":\"Persona 17\",\"screen_name\":\"usuaria17\"},\"follow_request_sent\":false,\"id\":\"VXNlcjoxNjI2NjM3ODQ3MzE4MTM0Nzg0\",\"identity_profile_labels_highlighted_label\":{},\"is_following\":false,\"location\":{\"location\":\"algún lugar\"},\"parody_commentary_fan_label\":\"None\",\"pinned_items\":{\"tweet_ids_str\":[\"2007790729695998253\"]},\"privacy\":{\"protected\":false},\"profile_bio\":{\"description\":\"bio de prueba\"},\"profile_image_shape\":\"Circle\",\"profile_translation\":{\"translator_type_enum\":\"None\"},\"relationship_counts\":{\"followers\":9714,\"following\":768},\"relationship_perspectives\":{\"blocking\":false,\"followed_by\":false,\"following\":false,\"muting\":false},\"rest_id\":\"1626637847318134784\",\"super_follow_eligible\":false,\"super_followed_by\":false,\"super_following\":false,\"tweet_counts\":{\"tweets\":73432},\"verification\":{\"is_blue_verified\":false}}}},\"counts\":{\"bookmark_count\":335,\"favorite_count\":282,\"quote_count\":0,\"reply_count\":2,\"retweet_count\":1},\"details\":{\"cashtag_entities\":[],\"created_at_ms\":1794257600000,\"display_text_range\":[0,18],\"full_text\":\"texto de prueba 36\",\"hashtag_entities\":[],\"smarttags\":[]},\"grok_analysis_button\":true,\"grok_translated_post_with_availability\":{\"__typename\":\"ApiGrokTranslateResponse\",\"is_available\":false},\"id\":\"VHdlZXQ6MjExOTg5NjE0MjMwNTc4NDI0Mg==\",\"legacy\":{\"conversation_id_str\":\"2119892770232156286\",\"entities\":{},\"lang\":\"en\"},\"media_entities2\":[],\"mention_entities\":[{\"id_str\":\"1643842814\",\"indices\":[0,16],\"screen_name\":\"usuaria18\"}],\"perspective\":{\"bookmarked\":true,\"favorited\":true,\"retweeted\":false},\"quick_promote_eligibility\":{\"eligibility\":\"IneligibleNotVerified\"},\"reply_to_results\":{\"__typename\":\"TweetResults\",\"id\":\"VHdlZXRSZXN1bHRzOjIxMTk4OTU1ODU5MTQ1NjQ4NTA=\",\"rest_id\":\"2119895585914564850\"},\"reply_to_user_results\":{\"id\":\"VXNlclJlc3VsdHM6MTY0Mzg0MjgxNA==\",\"rest_id\":\"1643842814\",\"result\":{\"__typename\":\"User\",\"core\":{\"screen_name\":\"usuaria18\"},\"id\":\"VXNlcjoxNjQzODQyODE0\",\"rest_id\":\"1643842814\"}},\"rest_id\":\"2119896142305784242\",\"url_entities\":[],\"views\":{\"count\":\"10322\"}}}}},\"entry_id\":\"tweet-2119896142305784242\",\"sort_index\":\"1881491399579128686\"},{\"content\":{\"__typename\":\"TimelineTimelineItem\",\"content\":{\"__isTimelineTimelineItemContent\":\"TimelineTweet\",\"__typename\":\"TimelineTweet\",\"display_type\":\"Tweet\",\"tweet_results\":{\"id\":\"VHdlZXRSZXN1bHRzOjIxMTg3OTU1NTczNTUyNTc5MTE=\",\"rest_id\":\"2118795557355257911\",\"result\":{\"__isTweetResult\":\"Tweet\",\"__typename\":\"Tweet\",\"cashtag_attachments\":[],\"conversation_muted\":false,\"core\":{\"user_results\":{\"id\":\"VXNlclJlc3VsdHM6MTM1MzQ1MjE0NzI3MTExMDY1Nw==\",\"result\":{\"__typename\":\"User\",\"avatar\":{\"image_url\":\"https://pbs.twimg.com/profile_images/1/u18_normal.jpg\"},\"core\":{\"name\":\"Persona 19\",\"screen_name\":\"usuaria19\"},\"follow_request_sent\":false,\"id\":\"VXNlcjoxMzUzNDUyMTQ3MjcxMTEwNjU3\",\"identity_profile_labels_highlighted_label\":{},\"is_following\":true,\"location\":{\"location\":\"algún lugar\"},\"parody_commentary_fan_label\":\"None\",\"pinned_items\":{\"tweet_ids_str\":[\"2099528602651889995\"]},\"privacy\":{\"protected\":false},\"profile_bio\":{\"description\":\"bio de prueba\"},\"profile_image_shape\":\"Circle\",\"profile_translation\":{\"translator_type_enum\":\"None\"},\"relationship_counts\":{\"followers\":27554,\"following\":653},\"relationship_perspectives\":{\"blocking\":false,\"followed_by\":false,\"following\":true,\"muting\":false},\"rest_id\":\"1353452147271110657\",\"super_follow_eligible\":false,\"super_followed_by\":false,\"super_following\":false,\"tweet_counts\":{\"tweets\":2234},\"verification\":{\"is_blue_verified\":false}}}},\"counts\":{\"bookmark_count\":2204,\"favorite_count\":29490,\"quote_count\":170,\"reply_count\":21,\"retweet_count\":4725},\"details\":{\"cashtag_entities\":[],\"created_at_ms\":1793995200000,\"display_text_range\":[0,18],\"full_text\":\"texto de prueba 37 https://t.co/XnhLN2HOns\",\"hashtag_entities\":[],\"smarttags\":[]},\"grok_analysis_button\":true,\"grok_translated_post_with_availability\":{\"__typename\":\"ApiGrokTranslateResponse\",\"is_available\":false},\"id\":\"VHdlZXQ6MjExODc5NTU1NzM1NTI1NzkxMQ==\",\"legacy\":{\"conversation_id_str\":\"2118795557355257911\",\"entities\":{\"media\":[{\"expanded_url\":\"https://x.com/usuaria/status/2118795557355257911/photo/1\"}]},\"lang\":\"en\",\"possibly_sensitive\":false},\"media_entities2\":[{\"allow_download_status\":{\"allow_download\":true},\"expanded_url\":\"https://x.com/usuaria/status/2118795557355257911/photo/1\",\"ext_playlists\":[],\"id_str\":\"2118514035696238593\",\"indices\":[8,31],\"media_url_https\":\"https://pbs.twimg.com/media/HWZ5SoVagAE-iHT.png\",\"original_info\":{\"height\":500,\"width\":500},\"type\":\"photo\"}],\"mention_entities\":[],\"perspective\":{\"bookmarked\":true,\"favorited\":true,\"retweeted\":true},\"quick_promote_eligibility\":{\"eligibility\":\"IneligibleNotVerified\"},\"rest_id\":\"2118795557355257911\",\"url_entities\":[],\"views\":{\"count\":\"391921\"}}}}},\"entry_id\":\"tweet-2118795557355257911\",\"sort_index\":\"1881153215112482048\"},{\"content\":{\"__typename\":\"TimelineTimelineItem\",\"content\":{\"__isTimelineTimelineItemContent\":\"TimelineTweet\",\"__typename\":\"TimelineTweet\",\"display_type\":\"Tweet\",\"tweet_results\":{\"id\":\"VHdlZXRSZXN1bHRzOjIxMTc0MzUxODQwMDE3MzcyMDA=\",\"rest_id\":\"2117435184001737200\",\"result\":{\"__isTweetResult\":\"Tweet\",\"__typename\":\"Tweet\",\"cashtag_attachments\":[],\"conversation_muted\":false,\"core\":{\"user_results\":{\"id\":\"VXNlclJlc3VsdHM6OTIyNjM5MTIzMTE4MTk4Nzg0\",\"result\":{\"__typename\":\"User\",\"avatar\":{\"image_url\":\"https://pbs.twimg.com/profile_images/1/u19_normal.jpg\"},\"core\":{\"name\":\"Persona 20\",\"screen_name\":\"usuaria20\"},\"follow_request_sent\":false,\"id\":\"VXNlcjo5MjI2MzkxMjMxMTgxOTg3ODQ=\",\"identity_profile_labels_highlighted_label\":{},\"is_following\":false,\"location\":{\"location\":\"algún lugar\"},\"parody_commentary_fan_label\":\"None\",\"pinned_items\":{\"tweet_ids_str\":[\"2068070630398791826\"]},\"privacy\":{\"protected\":false},\"profile_bio\":{\"description\":\"bio de prueba\"},\"profile_image_shape\":\"Circle\",\"profile_translation\":{\"translator_type_enum\":\"None\"},\"relationship_counts\":{\"followers\":186,\"following\":128},\"relationship_perspectives\":{\"blocking\":false,\"followed_by\":false,\"following\":false,\"muting\":false},\"rest_id\":\"922639123118198784\",\"super_follow_eligible\":false,\"super_followed_by\":false,\"super_following\":false,\"tweet_counts\":{\"tweets\":8093},\"verification\":{\"is_blue_verified\":false}}}},\"counts\":{\"bookmark_count\":261,\"favorite_count\":432,\"quote_count\":2,\"reply_count\":9,\"retweet_count\":11},\"details\":{\"cashtag_entities\":[],\"created_at_ms\":1793670862000,\"display_text_range\":[0,18],\"full_text\":\"texto de prueba 38 https://t.co/Xy9AHCulyP\",\"hashtag_entities\":[{\"indices\":[167,178],\"text\":\"texto de prueba 39\"}],\"smarttags\":[]},\"grok_analysis_button\":true,\"grok_translated_post_with_availability\":{\"__typename\":\"ApiGrokTranslateResponse\",\"is_available\":false},\"id\":\"VHdlZXQ6MjExNzQzNTE4NDAwMTczNzIwMA==\",\"legacy\":{\"conversation_id_str\":\"2117435184001737200\",\"entities\":{\"media\":[{\"expanded_url\":\"https://x.com/usuaria/status/2117435184001737200/photo/1\"}]},\"lang\":\"es\",\"possibly_sensitive\":false},\"media_entities2\":[{\"allow_download_status\":{\"allow_download\":true},\"expanded_url\":\"https://x.com/usuaria/status/2117435184001737200/photo/1\",\"ext_playlists\":[],\"id_str\":\"2117434890748604416\",\"indices\":[179,202],\"media_url_https\":\"https://pbs.twimg.com/media/HWKj0IIWsAAMaS4.png\",\"original_info\":{\"height\":210,\"width\":600},\"type\":\"photo\"}],\"mention_entities\":[],\"perspective\":{\"bookmarked\":true,\"favorited\":false,\"retweeted\":false},\"quick_promote_eligibility\":{\"eligibility\":\"IneligibleNotVerified\"},\"rest_id\":\"2117435184001737200\",\"url_entities\":[],\"views\":{\"count\":\"10513\"}}}}},\"entry_id\":\"tweet-2117435184001737200\",\"sort_index\":\"1880812318311286226\"},{\"content\":{\"__typename\":\"TimelineTimelineCursor\",\"cursor_type\":\"Top\",\"value\":\"HCaqmfqgr42DnTQAAA==\"},\"entry_id\":\"cursor-top-1881667046061590102\",\"sort_index\":\"1881667046061590102\"},{\"content\":{\"__typename\":\"TimelineTimelineCursor\",\"cursor_type\":\"Bottom\",\"stop_on_empty_response\":true,\"value\":\"HBbYkMGotLnhlTQAAA==\"},\"entry_id\":\"cursor-bottom-1879622711027180587\",\"sort_index\":\"1879622711027180587\"}]}],\"response_objects\":{}}}}}"}}))($R["tsr"]);document.currentScript.remove()</script>

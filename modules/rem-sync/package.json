@@ -1,0 +1,7 @@
+{
+  "name": "rem-sync",
+  "version": "1.0.0",
+  "description": "Servicio en primer plano de rem que revisa los mensajes de Instagram cada minuto (SYN-03)",
+  "main": "index.ts",
+  "private": true
+}
